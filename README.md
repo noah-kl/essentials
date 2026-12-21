@@ -49,6 +49,17 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - dash: BSD licence.
 - jq (MIT) includes decNumber (ICU) and Oniguruma (BSD-2-Clause).
   [Licence notices](packages/jq-1.8.2-1-notices.zip)
+- curl (curl licence) includes Mbed TLS, zlib and the okOS CA bundle.
+  [Licence notices](packages/curl-8.23.0-1-notices.zip)
+- xz (0BSD and public domain).
+  [Licence notices](packages/xz-5.8.5-1-notices.zip)
+- zstd (BSD-3-Clause).
+  [Licence notices](packages/zstd-1.6.0-1-notices.zip)
+- bzip2 (BSD-style bzip2 licence).
+  [Licence notices](packages/bzip2-1.0.8-1-notices.zip)
+- lz4 (GPL-2.0-only CLI, BSD-2-Clause library).
+  [Corresponding source](packages/lz4-1.11.1-1-source.tar.gz)
+  and [licence notices](packages/lz4-1.11.1-1-notices.zip).
 - toybox: 0BSD.
 - Lua (MIT) provides the `lua` interpreter. Its
   [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the

@@ -9,6 +9,20 @@
     "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp",
     "version": "26.8.3.1-1"
   },
+  "bzip2": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/bzip2-1.0.8-1.okp",
+    "summary": "bzip2 compression and decompression (BSD-style bzip2 licence)",
+    "version": "1.0.8-1"
+  },
+  "curl": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/curl-8.23.0-1.okp",
+    "summary": "HTTP and HTTPS transfer client with the okOS CA bundle (curl licence)",
+    "version": "8.23.0-1"
+  },
   "dash": {
     "arch": "x86_64",
     "depends": [],
@@ -37,6 +51,13 @@
     "summary": "Lua interpreter for scripts and interactive use (MIT)",
     "version": "5.5.1-1"
   },
+  "lz4": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/lz4-1.11.1-1.okp",
+    "summary": "LZ4 compression and decompression (GPL-2.0-only CLI; BSD-2-Clause library)",
+    "version": "1.11.1-1"
+  },
   "sql": {
     "arch": "x86_64",
     "depends": [],
@@ -50,5 +71,19 @@
     "file": "packages/toybox-0.8.12-2.okp",
     "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
     "version": "0.8.12-2"
+  },
+  "xz": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/xz-5.8.5-1.okp",
+    "summary": "XZ and LZMA compression and decompression (0BSD and public domain)",
+    "version": "5.8.5-1"
+  },
+  "zstd": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/zstd-1.6.0-1.okp",
+    "summary": "Zstandard compression and decompression (BSD-3-Clause)",
+    "version": "1.6.0-1"
   }
 }
