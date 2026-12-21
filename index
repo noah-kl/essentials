@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797888402
+Date: 1797892666
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -30,6 +30,16 @@ Permissions: read
 Size: 119616
 SHA256: b29224f428bf10a71499f9941f16ea790ec0e4c1c5ee55e6fe9d72fdfce65f8c
 File: packages/b3sum-1.8.7-1.okp
+
+Package: bash
+Version: 5.3.20-1
+Summary: GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network
+Size: 1500328
+SHA256: 93a09a9a5611a83ba59ec98f395644b692453e0e8ddf68eabe0ad06ca5df003f
+File: packages/bash-5.3.20-1.okp
 
 Package: bc
 Version: 7.0.3-1
@@ -201,6 +211,16 @@ Size: 1015448
 SHA256: e393bb30a03fdeaec7efb80cba3e309f0ad7f1e9973d3fecbd9cff4b591aca86
 File: packages/jq-1.8.2-1.okp
 
+Package: less
+Version: 710-1
+Summary: The less pager: page, search and scroll through text (GPL-3.0+ or Less License)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 589568
+SHA256: 92e2ecb40a63f6c81576c3e56f3b8cbf055c8a0db2e30e1679eb8a166189214b
+File: packages/less-710-1.okp
+
 Package: lua
 Version: 5.5.1-1
 Summary: Lua interpreter for scripts and interactive use (MIT)
@@ -261,15 +281,25 @@ Size: 250736
 SHA256: 559ed90ce343674934a430664ab9f392b32416c7ad406785f896e6f34b5599d1
 File: packages/micropython-1.29.0-1.okp
 
+Package: nano
+Version: 9.4-1
+Summary: GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 962432
+SHA256: 6e1f9be1f59c57004ea1c120ce36bc719ff3dbd75c39b01589fe4fe044fb7960
+File: packages/nano-9.4-1.okp
+
 Package: okTerm
-Version: 0.1-1
-Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback (MIT/OFL parts)
-Depends: dash, toybox
+Version: 0.2-1
+Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback; runs bash (MIT/OFL parts)
+Depends: bash, dash, toybox
 Architecture: x86_64
 Permissions: read,write,clipboard,gui
-Size: 811492
-SHA256: 32d6f12f5c6e53c3f4fe011a5385952b08348bfb7d2336e3a9bdc7d710e41e91
-File: packages/okTerm-0.1-1.okp
+Size: 811508
+SHA256: 8ff1d07ead0c965cc3317ab87a026ece52d40262a8883449e8d98089327b0275
+File: packages/okTerm-0.2-1.okp
 
 Package: python3
 Version: 3.13.18-1
@@ -302,14 +332,24 @@ SHA256: 6981159b008fa17547b4c205bd2499e7fc4e0bc0c010dd3ff62970bd4fca19ef
 File: packages/sql-3.54.1-1.okp
 
 Package: toybox
-Version: 0.8.12-2
-Summary: About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)
+Version: 0.8.12-3
+Summary: About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort, stty... (0BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 541624
-SHA256: faa59f421d748cbd7d02a76c71bf82004cbc8aba314e90e5da46daa9210ee6ec
-File: packages/toybox-0.8.12-2.okp
+Size: 607512
+SHA256: 5c2de166449cb8b82d741ebbb5ec5d343e0844712fea4dd799a68034463ae59e
+File: packages/toybox-0.8.12-3.okp
+
+Package: tput
+Version: 6.6-1
+Summary: ncurses tput: query and set terminal capabilities from scripts (MIT/X11)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 242568
+SHA256: c3e6225725ffc37f96f4a0a3f3cee718833b7e3c049b6f5a5eae0334ce860d7f
+File: packages/tput-6.6-1.okp
 
 Package: tree
 Version: 2.3.2-1

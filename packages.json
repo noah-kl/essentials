@@ -23,6 +23,13 @@
     "summary": "BLAKE3 checksums for files and stdin (CC0 library, MIT CLI)",
     "version": "1.8.7-1"
   },
+  "bash": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/bash-5.3.20-1.okp",
+    "summary": "GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)",
+    "version": "5.3.20-1"
+  },
   "bc": {
     "arch": "x86_64",
     "depends": [],
@@ -148,6 +155,13 @@
     "summary": "Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)",
     "version": "1.8.2-1"
   },
+  "less": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/less-710-1.okp",
+    "summary": "The less pager: page, search and scroll through text (GPL-3.0+ or Less License)",
+    "version": "710-1"
+  },
   "lua": {
     "arch": "x86_64",
     "depends": [],
@@ -192,15 +206,23 @@
     "summary": "Minimal Unix MicroPython interpreter (MIT)",
     "version": "1.29.0-1"
   },
+  "nano": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/nano-9.4-1.okp",
+    "summary": "GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)",
+    "version": "9.4-1"
+  },
   "okTerm": {
     "arch": "x86_64",
     "depends": [
+      "bash",
       "dash",
       "toybox"
     ],
-    "file": "packages/okTerm-0.1-1.okp",
-    "summary": "Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback (MIT/OFL parts)",
-    "version": "0.1-1"
+    "file": "packages/okTerm-0.2-1.okp",
+    "summary": "Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback; runs bash (MIT/OFL parts)",
+    "version": "0.2-1"
   },
   "python3": {
     "arch": "x86_64",
@@ -226,9 +248,16 @@
   "toybox": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/toybox-0.8.12-2.okp",
-    "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
-    "version": "0.8.12-2"
+    "file": "packages/toybox-0.8.12-3.okp",
+    "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort, stty... (0BSD)",
+    "version": "0.8.12-3"
+  },
+  "tput": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/tput-6.6-1.okp",
+    "summary": "ncurses tput: query and set terminal capabilities from scripts (MIT/X11)",
+    "version": "6.6-1"
   },
   "tree": {
     "arch": "x86_64",

@@ -100,5 +100,18 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   under the GPL-3.0) and hunspell 1.7.6 (MPL-1.1/GPL/LGPL), with the SCOWL
   en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-1-source.zip):
   the upstream archives, the okOS patch and build files, and licence notices.
+- bash 5.3 with official patches 1–20 (GPL-3.0-or-later), linked statically
+  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-1-source.tar.gz):
+  the upstream archive, the patches, the okOS prompt patch and build script.
+- less (GPL-3.0-or-later or the Less License), with ncurses.
+  [Corresponding source](packages/less-710-1-source.tar.gz)
+- GNU nano (GPL-3.0-or-later), with ncurses.
+  [Corresponding source](packages/nano-9.4-1-source.tar.gz)
+- tput (ncurses, MIT/X11).
+- okTerm (okOS, MIT) includes libvterm (MIT), stb_truetype (public domain or
+  MIT) and IBM Plex Mono (SIL OFL 1.1). The licence texts are in a pack
+  inside the package.
+- bash, less, nano, tput and okTerm carry their licence texts in a pack
+  inside the package as well.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.
