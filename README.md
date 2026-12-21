@@ -47,6 +47,8 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 ## Licences
 
 - dash: BSD licence.
+- jq (MIT) includes decNumber (ICU) and Oniguruma (BSD-2-Clause).
+  [Licence notices](packages/jq-1.8.2-1-notices.zip)
 - toybox: 0BSD.
 - Lua (MIT) provides the `lua` interpreter. Its
   [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the

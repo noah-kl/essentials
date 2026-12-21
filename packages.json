@@ -23,6 +23,13 @@
     "summary": "DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD",
     "version": "0.1-1"
   },
+  "jq": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/jq-1.8.2-1.okp",
+    "summary": "Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)",
+    "version": "1.8.2-1"
+  },
   "lua": {
     "arch": "x86_64",
     "depends": [],

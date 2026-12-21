@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797838177
+Date: 1797839369
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -30,6 +30,16 @@ Permissions: read,write,gui,audio
 Size: 561168
 SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
 File: packages/doom-0.1-1.okp
+
+Package: jq
+Version: 1.8.2-1
+Summary: Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 1015448
+SHA256: e393bb30a03fdeaec7efb80cba3e309f0ad7f1e9973d3fecbd9cff4b591aca86
+File: packages/jq-1.8.2-1.okp
 
 Package: lua
 Version: 5.5.1-1
