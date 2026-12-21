@@ -68,6 +68,17 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - byacc (public domain). [Notices](packages/byacc-20260126-1-notices.zip)
 - m4 (BSD and ISC). [Licence notices](packages/m4-6.7-1-notices.zip)
 - bc and dc (BSD-2-Clause). [Licence notices](packages/calculators-7.0.3-1-notices.zip)
+- file (BSD) ships with its magic database. [Licence notices](packages/file-5.48-1-notices.zip)
+- mandoc (ISC and BSD) includes zlib for gzip-compressed manuals.
+  [Licence notices](packages/mandoc-1.14.6-1-notices.zip)
+- qjs (QuickJS, MIT). [Licence notices](packages/qjs-2026-06-04-1-notices.zip)
+- MicroPython (MIT). [Licence notices](packages/micropython-1.29.0-1-notices.zip)
+- tree (GPL-2.0-or-later). [Corresponding source](packages/tree-2.3.2-1-source.tar.gz)
+  and [licence notices](packages/tree-2.3.2-1-notices.zip).
+- cmark (BSD). [Licence notices](packages/cmark-0.31.2-1-notices.zip)
+- ed (OpenED, BSD and ISC). [Licence notices](packages/ed-7.4-1-notices.zip)
+- b3sum uses the upstream BLAKE3 C library (CC0) with the okOS command (MIT).
+  [Licence notices](packages/b3sum-1.8.7-1-notices.zip)
 - toybox: 0BSD.
 - Lua (MIT) provides the `lua` interpreter. Its
   [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the

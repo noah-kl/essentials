@@ -9,6 +9,13 @@
     "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp",
     "version": "26.8.3.1-1"
   },
+  "b3sum": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/b3sum-1.8.7-1.okp",
+    "summary": "BLAKE3 checksums for files and stdin (CC0 library, MIT CLI)",
+    "version": "1.8.7-1"
+  },
   "bc": {
     "arch": "x86_64",
     "depends": [],
@@ -53,6 +60,13 @@
     "summary": "bzip2 compression and decompression (BSD-style bzip2 licence)",
     "version": "1.0.8-1"
   },
+  "cmark": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/cmark-0.31.2-1.okp",
+    "summary": "Convert CommonMark to HTML and other text formats (BSD)",
+    "version": "0.31.2-1"
+  },
   "curl": {
     "arch": "x86_64",
     "depends": [],
@@ -80,6 +94,20 @@
     "file": "packages/doom-0.1-1.okp",
     "summary": "DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD",
     "version": "0.1-1"
+  },
+  "ed": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/ed-7.4-1.okp",
+    "summary": "Portable OpenBSD line editor (BSD and ISC)",
+    "version": "7.4-1"
+  },
+  "file": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/file-5.48-1.okp",
+    "summary": "File type identification with a bundled magic database (BSD)",
+    "version": "5.48-1"
   },
   "jq": {
     "arch": "x86_64",
@@ -109,6 +137,27 @@
     "summary": "Portable OpenBSD m4 macro processor (BSD and ISC)",
     "version": "6.7-1"
   },
+  "mandoc": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/mandoc-1.14.6-1.okp",
+    "summary": "Plain-text rendering of man and mdoc sources (ISC and BSD)",
+    "version": "1.14.6-1"
+  },
+  "micropython": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/micropython-1.29.0-1.okp",
+    "summary": "Minimal Unix MicroPython interpreter (MIT)",
+    "version": "1.29.0-1"
+  },
+  "qjs": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/qjs-2026-06-04-1.okp",
+    "summary": "QuickJS JavaScript interpreter with a line-based prompt (MIT)",
+    "version": "2026-06-04-1"
+  },
   "sql": {
     "arch": "x86_64",
     "depends": [],
@@ -122,6 +171,13 @@
     "file": "packages/toybox-0.8.12-2.okp",
     "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
     "version": "0.8.12-2"
+  },
+  "tree": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/tree-2.3.2-1.okp",
+    "summary": "Recursive directory listings (GPL-2.0-or-later)",
+    "version": "2.3.2-1"
   },
   "unzip": {
     "arch": "x86_64",

@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797840580
+Date: 1797841405
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -10,6 +10,16 @@ Permissions: read,write,network,clipboard,gui
 Size: 282397632
 SHA256: 3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22
 File: https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp
+
+Package: b3sum
+Version: 1.8.7-1
+Summary: BLAKE3 checksums for files and stdin (CC0 library, MIT CLI)
+Depends: 
+Architecture: x86_64
+Permissions: read
+Size: 119616
+SHA256: b29224f428bf10a71499f9941f16ea790ec0e4c1c5ee55e6fe9d72fdfce65f8c
+File: packages/b3sum-1.8.7-1.okp
 
 Package: bc
 Version: 7.0.3-1
@@ -71,6 +81,16 @@ Size: 200592
 SHA256: 7330661ba16e00d0f5858bc98bf1caf465e0a55274127e9803d2eb88b30b3bfa
 File: packages/bzip2-1.0.8-1.okp
 
+Package: cmark
+Version: 0.31.2-1
+Summary: Convert CommonMark to HTML and other text formats (BSD)
+Depends: 
+Architecture: x86_64
+Permissions: read
+Size: 234336
+SHA256: 4f8bb5c61c5c35555e154d703cd3f6b144674ce1bdc57dccb7778350023a10e8
+File: packages/cmark-0.31.2-1.okp
+
 Package: curl
 Version: 8.23.0-1
 Summary: HTTP and HTTPS transfer client with the okOS CA bundle (curl licence)
@@ -110,6 +130,26 @@ Permissions: read,write,gui,audio
 Size: 561168
 SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
 File: packages/doom-0.1-1.okp
+
+Package: ed
+Version: 7.4-1
+Summary: Portable OpenBSD line editor (BSD and ISC)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 197480
+SHA256: 8348cbf96e77a23589c05ff147e5213e8d88efe11aab5cdce567f051ff1f0018
+File: packages/ed-7.4-1.okp
+
+Package: file
+Version: 5.48-1
+Summary: File type identification with a bundled magic database (BSD)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 11172576
+SHA256: cbcc69f7afd94601083305c348f7e781ca93fc815e6f9922c25c287f652c6f64
+File: packages/file-5.48-1.okp
 
 Package: jq
 Version: 1.8.2-1
@@ -151,6 +191,36 @@ Size: 219016
 SHA256: ec00ac9a2920ab5a162ed5085852018d71033a74f28e67eab8a7e3df9bd9ce30
 File: packages/m4-6.7-1.okp
 
+Package: mandoc
+Version: 1.14.6-1
+Summary: Plain-text rendering of man and mdoc sources (ISC and BSD)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 695264
+SHA256: c674d850a9716e35843ed1e8c9febfa29732c5ba0efa54494787f7d4f37d76d7
+File: packages/mandoc-1.14.6-1.okp
+
+Package: micropython
+Version: 1.29.0-1
+Summary: Minimal Unix MicroPython interpreter (MIT)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 250736
+SHA256: 559ed90ce343674934a430664ab9f392b32416c7ad406785f896e6f34b5599d1
+File: packages/micropython-1.29.0-1.okp
+
+Package: qjs
+Version: 2026-06-04-1
+Summary: QuickJS JavaScript interpreter with a line-based prompt (MIT)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 1246312
+SHA256: 7ace7d4ea45316b3a73f8791e488b1d0ea78ad5c41aa889886764342fc72626c
+File: packages/qjs-2026-06-04-1.okp
+
 Package: sql
 Version: 3.54.1-1
 Summary: SQLite command-line shell and embedded database engine (public domain)
@@ -170,6 +240,16 @@ Permissions: read,write
 Size: 541624
 SHA256: faa59f421d748cbd7d02a76c71bf82004cbc8aba314e90e5da46daa9210ee6ec
 File: packages/toybox-0.8.12-2.okp
+
+Package: tree
+Version: 2.3.2-1
+Summary: Recursive directory listings (GPL-2.0-or-later)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 211200
+SHA256: 966ee514d9772d0a0800b894e6be8e8fb63fb12141c9795e479bd6b6b0a768aa
+File: packages/tree-2.3.2-1.okp
 
 Package: unzip
 Version: 6.0-1
