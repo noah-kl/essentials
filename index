@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797836149
+Date: 1797836185
 
 Package: dash
 Version: 0.5.12-2
@@ -8,7 +8,7 @@ Depends:
 Architecture: x86_64
 Permissions: read,write,network
 Size: 238960
-SHA256: 13cc58d997c313a9dfd324456590a30726b730826b80cc87a37f06a84b89e160
+SHA256: 65725b310f48d4d75a6c7228ce4c79d0def2272700a687b8afbaafc912b5a57c
 File: packages/dash-0.5.12-2.okp
 
 Package: doom
@@ -28,5 +28,5 @@ Depends:
 Architecture: x86_64
 Permissions: read,write
 Size: 541624
-SHA256: 65df9d188819a0cdc78b3032176c7734fd36682c3d5744bffb592f5c0bdc424c
+SHA256: faa59f421d748cbd7d02a76c71bf82004cbc8aba314e90e5da46daa9210ee6ec
 File: packages/toybox-0.8.12-2.okp
