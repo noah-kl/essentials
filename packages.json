@@ -1,0 +1,23 @@
+{
+  "dash": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/dash-0.5.12-1.okp",
+    "summary": "Debian Almquist shell: a small, fast POSIX shell (BSD licence)",
+    "version": "0.5.12-1"
+  },
+  "doom": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/doom-0.1-1.okp",
+    "summary": "DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD",
+    "version": "0.1-1"
+  },
+  "toybox": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/toybox-0.8.12-1.okp",
+    "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
+    "version": "0.8.12-1"
+  }
+}

@@ -1,0 +1,32 @@
+Repository: essentials
+Date: 1797834976
+
+Package: dash
+Version: 0.5.12-1
+Summary: Debian Almquist shell: a small, fast POSIX shell (BSD licence)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network
+Size: 238960
+SHA256: 13cc58d997c313a9dfd324456590a30726b730826b80cc87a37f06a84b89e160
+File: packages/dash-0.5.12-1.okp
+
+Package: doom
+Version: 0.1-1
+Summary: DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD
+Depends: 
+Architecture: x86_64
+Permissions: read,write,gui,audio
+Size: 561168
+SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
+File: packages/doom-0.1-1.okp
+
+Package: toybox
+Version: 0.8.12-1
+Summary: About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 541624
+SHA256: 65df9d188819a0cdc78b3032176c7734fd36682c3d5744bffb592f5c0bdc424c
+File: packages/toybox-0.8.12-1.okp

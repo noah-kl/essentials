@@ -1,0 +1,49 @@
+# essentials
+
+The default package repository for [okOS](https://github.com/noah-kl/okos).
+okOS's package manager, `pkg`, and the Software app use it out of the box:
+
+```
+pkg update
+pkg search
+pkg install dash toybox
+```
+
+## Layout
+
+- `index`: the package list, one stanza per package (name, version,
+  summary, dependencies, architecture, permissions, size, SHA-256, file).
+- `index.sig`: an ECDSA P-256 signature of `index` (SHA-256, DER).
+- `packages/`: the `.okp` packages, plus anything a package's licence asks to
+  publish beside it (DOOM's source).
+- `packages.json`: the maintainer's metadata, from which `index` is built.
+
+okOS ships this repository's public key. It refuses an index that doesn't
+verify, an index older than the one it already has, and any package whose
+size or SHA-256 differs from the signed index. So these files can be
+mirrored anywhere without being trusted.
+
+Public key (for `pkg repo add`):
+
+```
+04dfef1c662e02c8e0faa8308b1cf11668ad7e18d1f35780196e964a3909e2cb761f44c526cf87da799a7ccc485297ceec69210fc29b4cfd2ddf92f0ca82b69e0c
+```
+
+## Maintaining
+
+`tools/pkgrepo.py` in the okOS repository adds packages and re-signs the
+index. The private key stays outside this repository:
+
+```
+python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
+    --version 0.5.12-1 --summary "..."
+```
+
+`doom.kpkg` is from an older okOS package format and is kept for reference.
+
+## Licences
+
+- dash: BSD licence.
+- toybox: 0BSD.
+- doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
+  `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.
