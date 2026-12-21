@@ -60,6 +60,14 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - lz4 (GPL-2.0-only CLI, BSD-2-Clause library).
   [Corresponding source](packages/lz4-1.11.1-1-source.tar.gz)
   and [licence notices](packages/lz4-1.11.1-1-notices.zip).
+- bsdtar and bsdcpio (libarchive, BSD-2-Clause).
+  [Licence notices](packages/libarchive-3.8.11-1-notices.zip)
+- zip and unzip (Info-ZIP) are okOS builds with Debian maintenance patches.
+  [zip notices](packages/zip-3.0-1-notices.zip) and [unzip notices](packages/unzip-6.0-1-notices.zip)
+- bmake (BSD). [Licence notices](packages/bmake-20260912-1-notices.zip)
+- byacc (public domain). [Notices](packages/byacc-20260126-1-notices.zip)
+- m4 (BSD and ISC). [Licence notices](packages/m4-6.7-1-notices.zip)
+- bc and dc (BSD-2-Clause). [Licence notices](packages/calculators-7.0.3-1-notices.zip)
 - toybox: 0BSD.
 - Lua (MIT) provides the `lua` interpreter. Its
   [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the

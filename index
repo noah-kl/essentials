@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797839573
+Date: 1797840580
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -10,6 +10,56 @@ Permissions: read,write,network,clipboard,gui
 Size: 282397632
 SHA256: 3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22
 File: https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp
+
+Package: bc
+Version: 7.0.3-1
+Summary: Arbitrary-precision calculator language (BSD-2-Clause)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 258960
+SHA256: 18821186d631e4f53694c501c6b286fa5794260c8c8c1ccc4c120b0f5394961f
+File: packages/bc-7.0.3-1.okp
+
+Package: bmake
+Version: 20260912-1
+Summary: Portable NetBSD make with bundled system makefiles (BSD)
+Depends: dash
+Architecture: x86_64
+Permissions: read,write
+Size: 893448
+SHA256: 28c70438017a2e980c461b7a88c2d444cffdbceca13ab43cfed65cfd6b4e0396
+File: packages/bmake-20260912-1.okp
+
+Package: bsdcpio
+Version: 3.8.11-1
+Summary: Read and create cpio archives (libarchive BSD-2-Clause)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 962560
+SHA256: 5b22e2fca72eefcd1973fc2288b0b22246b3158faca119ab31b5a09b862ad251
+File: packages/bsdcpio-3.8.11-1.okp
+
+Package: bsdtar
+Version: 3.8.11-1
+Summary: Read and create tar and ZIP archives (libarchive BSD-2-Clause)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 1044480
+SHA256: 85e172099f4740d19ddf00379b136213794aff360a4ceff1f57c275d742f1f70
+File: packages/bsdtar-3.8.11-1.okp
+
+Package: byacc
+Version: 20260126-1
+Summary: Berkeley Yacc parser generator (public domain)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 255336
+SHA256: 24106a3809d3a9594ff1ec275366c2d08fa90b9c2b8506f8f5f321389df94815
+File: packages/byacc-20260126-1.okp
 
 Package: bzip2
 Version: 1.0.8-1
@@ -40,6 +90,16 @@ Permissions: read,write,network
 Size: 238960
 SHA256: 65725b310f48d4d75a6c7228ce4c79d0def2272700a687b8afbaafc912b5a57c
 File: packages/dash-0.5.12-2.okp
+
+Package: dc
+Version: 7.0.3-1
+Summary: Arbitrary-precision reverse Polish calculator (BSD-2-Clause)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 258960
+SHA256: a958296be1e2100b6c7ef29332b9781e269fe8b0ee20a009a5301c6682a86424
+File: packages/dc-7.0.3-1.okp
 
 Package: doom
 Version: 0.1-1
@@ -81,6 +141,16 @@ Size: 316240
 SHA256: 2fd065cc9a17f48a638a0d5a0ee992c7b690cf2c044b1d53f55507469691bd51
 File: packages/lz4-1.11.1-1.okp
 
+Package: m4
+Version: 6.7-1
+Summary: Portable OpenBSD m4 macro processor (BSD and ISC)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 219016
+SHA256: ec00ac9a2920ab5a162ed5085852018d71033a74f28e67eab8a7e3df9bd9ce30
+File: packages/m4-6.7-1.okp
+
 Package: sql
 Version: 3.54.1-1
 Summary: SQLite command-line shell and embedded database engine (public domain)
@@ -101,6 +171,16 @@ Size: 541624
 SHA256: faa59f421d748cbd7d02a76c71bf82004cbc8aba314e90e5da46daa9210ee6ec
 File: packages/toybox-0.8.12-2.okp
 
+Package: unzip
+Version: 6.0-1
+Summary: Extract and inspect ZIP archives (Info-ZIP, with Debian maintenance patches)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 271400
+SHA256: 96ac641a253adc8fe925f5cb07d5a34ee6cfc0abd9a599801a8bf24f69fcfda6
+File: packages/unzip-6.0-1.okp
+
 Package: xz
 Version: 5.8.5-1
 Summary: XZ and LZMA compression and decompression (0BSD and public domain)
@@ -110,6 +190,16 @@ Permissions: read,write
 Size: 291992
 SHA256: 78b311f99f9f0e7d74d49a11f517ff8b3da0535f79625307a7ef0438a3b4f55d
 File: packages/xz-5.8.5-1.okp
+
+Package: zip
+Version: 3.0-1
+Summary: Create ZIP archives (Info-ZIP, with Debian maintenance patches)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 329528
+SHA256: 56ac9262831bb467e9c6c6f0dfee841db5395f10115a894de4ec886c99bdd1dc
+File: packages/zip-3.0-1.okp
 
 Package: zstd
 Version: 1.6.0-1

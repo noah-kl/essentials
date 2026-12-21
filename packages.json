@@ -9,6 +9,43 @@
     "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp",
     "version": "26.8.3.1-1"
   },
+  "bc": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/bc-7.0.3-1.okp",
+    "summary": "Arbitrary-precision calculator language (BSD-2-Clause)",
+    "version": "7.0.3-1"
+  },
+  "bmake": {
+    "arch": "x86_64",
+    "depends": [
+      "dash"
+    ],
+    "file": "packages/bmake-20260912-1.okp",
+    "summary": "Portable NetBSD make with bundled system makefiles (BSD)",
+    "version": "20260912-1"
+  },
+  "bsdcpio": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/bsdcpio-3.8.11-1.okp",
+    "summary": "Read and create cpio archives (libarchive BSD-2-Clause)",
+    "version": "3.8.11-1"
+  },
+  "bsdtar": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/bsdtar-3.8.11-1.okp",
+    "summary": "Read and create tar and ZIP archives (libarchive BSD-2-Clause)",
+    "version": "3.8.11-1"
+  },
+  "byacc": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/byacc-20260126-1.okp",
+    "summary": "Berkeley Yacc parser generator (public domain)",
+    "version": "20260126-1"
+  },
   "bzip2": {
     "arch": "x86_64",
     "depends": [],
@@ -29,6 +66,13 @@
     "file": "packages/dash-0.5.12-2.okp",
     "summary": "Debian Almquist shell: a small, fast POSIX shell (BSD licence)",
     "version": "0.5.12-2"
+  },
+  "dc": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/dc-7.0.3-1.okp",
+    "summary": "Arbitrary-precision reverse Polish calculator (BSD-2-Clause)",
+    "version": "7.0.3-1"
   },
   "doom": {
     "arch": "x86_64",
@@ -58,6 +102,13 @@
     "summary": "LZ4 compression and decompression (GPL-2.0-only CLI; BSD-2-Clause library)",
     "version": "1.11.1-1"
   },
+  "m4": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/m4-6.7-1.okp",
+    "summary": "Portable OpenBSD m4 macro processor (BSD and ISC)",
+    "version": "6.7-1"
+  },
   "sql": {
     "arch": "x86_64",
     "depends": [],
@@ -72,12 +123,26 @@
     "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
     "version": "0.8.12-2"
   },
+  "unzip": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/unzip-6.0-1.okp",
+    "summary": "Extract and inspect ZIP archives (Info-ZIP, with Debian maintenance patches)",
+    "version": "6.0-1"
+  },
   "xz": {
     "arch": "x86_64",
     "depends": [],
     "file": "packages/xz-5.8.5-1.okp",
     "summary": "XZ and LZMA compression and decompression (0BSD and public domain)",
     "version": "5.8.5-1"
+  },
+  "zip": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/zip-3.0-1.okp",
+    "summary": "Create ZIP archives (Info-ZIP, with Debian maintenance patches)",
+    "version": "3.0-1"
   },
   "zstd": {
     "arch": "x86_64",
