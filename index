@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797882855
+Date: 1797888402
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -260,6 +260,16 @@ Permissions: read,write
 Size: 250736
 SHA256: 559ed90ce343674934a430664ab9f392b32416c7ad406785f896e6f34b5599d1
 File: packages/micropython-1.29.0-1.okp
+
+Package: okTerm
+Version: 0.1-1
+Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback (MIT/OFL parts)
+Depends: dash, toybox
+Architecture: x86_64
+Permissions: read,write,clipboard,gui
+Size: 811492
+SHA256: 32d6f12f5c6e53c3f4fe011a5385952b08348bfb7d2336e3a9bdc7d710e41e91
+File: packages/okTerm-0.1-1.okp
 
 Package: python3
 Version: 3.13.18-1

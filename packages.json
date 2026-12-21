@@ -192,6 +192,16 @@
     "summary": "Minimal Unix MicroPython interpreter (MIT)",
     "version": "1.29.0-1"
   },
+  "okTerm": {
+    "arch": "x86_64",
+    "depends": [
+      "dash",
+      "toybox"
+    ],
+    "file": "packages/okTerm-0.1-1.okp",
+    "summary": "Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback (MIT/OFL parts)",
+    "version": "0.1-1"
+  },
   "python3": {
     "arch": "x86_64",
     "depends": [],
