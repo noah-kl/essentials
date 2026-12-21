@@ -185,6 +185,13 @@
     "summary": "Minimal Unix MicroPython interpreter (MIT)",
     "version": "1.29.0-1"
   },
+  "python3": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/python3-3.13.18-1.okp",
+    "summary": "CPython interpreter with bundled standard library (Python licence)",
+    "version": "3.13.18-1"
+  },
   "qjs": {
     "arch": "x86_64",
     "depends": [],
