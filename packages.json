@@ -23,6 +23,20 @@
     "summary": "DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD",
     "version": "0.1-1"
   },
+  "lua": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/lua-5.5.1-1.okp",
+    "summary": "Lua interpreter for scripts and interactive use (MIT)",
+    "version": "5.5.1-1"
+  },
+  "sql": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/sql-3.54.1-1.okp",
+    "summary": "SQLite command-line shell and embedded database engine (public domain)",
+    "version": "3.54.1-1"
+  },
   "toybox": {
     "arch": "x86_64",
     "depends": [],

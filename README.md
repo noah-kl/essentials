@@ -48,6 +48,13 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 
 - dash: BSD licence.
 - toybox: 0BSD.
+- Lua (MIT) provides the `lua` interpreter. Its
+  [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the
+  Lua and runtime licence notices.
+- SQLite (public domain) provides the `sql` shell. Its
+  [distribution archive](packages/sql-3.54.1-1-distribution.zip) includes the
+  SQLite and runtime licence notices.
+- The Lua and SQLite okOS adapters use the [okOS MIT licence](packages/okos-port-LICENSE.txt).
 - LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
   is the upstream release plus the okOS patch and build files attached to
   its release.

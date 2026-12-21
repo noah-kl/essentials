@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797837305
+Date: 1797838177
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -30,6 +30,26 @@ Permissions: read,write,gui,audio
 Size: 561168
 SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
 File: packages/doom-0.1-1.okp
+
+Package: lua
+Version: 5.5.1-1
+Summary: Lua interpreter for scripts and interactive use (MIT)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 385480
+SHA256: e7e1e1696f2bb7b9335ea5d193f28493487a6e7b3f3b444b2bd476d9d1cbff39
+File: packages/lua-5.5.1-1.okp
+
+Package: sql
+Version: 3.54.1-1
+Summary: SQLite command-line shell and embedded database engine (public domain)
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 1464296
+SHA256: 6981159b008fa17547b4c205bd2499e7fc4e0bc0c010dd3ff62970bd4fca19ef
+File: packages/sql-3.54.1-1.okp
 
 Package: toybox
 Version: 0.8.12-2
