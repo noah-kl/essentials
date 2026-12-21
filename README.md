@@ -17,6 +17,9 @@ pkg install dash toybox
 - `packages/`: the `.okp` packages, plus anything a package's licence asks to
   publish beside it (DOOM's source).
 - `packages.json`: the maintainer's metadata, from which `index` is built.
+- Packages over GitHub's 100 MB file limit (LibreOffice) are attached to
+  [Releases](https://github.com/noah-kl/essentials/releases); the index
+  gives their full URL.
 
 okOS ships this repository's public key. It refuses an index that doesn't
 verify, an index older than the one it already has, and any package whose
@@ -45,5 +48,8 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 
 - dash: BSD licence.
 - toybox: 0BSD.
+- LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
+  is the upstream release plus the okOS patch and build files attached to
+  its release.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.

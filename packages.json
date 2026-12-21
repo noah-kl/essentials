@@ -1,4 +1,14 @@
 {
+  "LibreOffice": {
+    "arch": "x86_64",
+    "caps": 31,
+    "depends": [],
+    "sha256": "3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22",
+    "size": 282397632,
+    "summary": "LibreOffice office suite: Writer, Calc, Impress, Draw (MPL-2.0; source: see the release)",
+    "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp",
+    "version": "26.8.3.1-1"
+  },
   "dash": {
     "arch": "x86_64",
     "depends": [],

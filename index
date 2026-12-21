@@ -1,5 +1,15 @@
 Repository: essentials
-Date: 1797836185
+Date: 1797837305
+
+Package: LibreOffice
+Version: 26.8.3.1-1
+Summary: LibreOffice office suite: Writer, Calc, Impress, Draw (MPL-2.0; source: see the release)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network,clipboard,gui
+Size: 282397632
+SHA256: 3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22
+File: https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp
 
 Package: dash
 Version: 0.5.12-2
