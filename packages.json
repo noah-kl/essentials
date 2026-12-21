@@ -1,4 +1,11 @@
 {
+  "FeatherPad": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/FeatherPad-1.6.4-1.okp",
+    "summary": "Lightweight Qt text editor with tabs, highlighting and spell checking (GPL-3.0+)",
+    "version": "1.6.4-1"
+  },
   "LibreOffice": {
     "arch": "x86_64",
     "caps": 31,

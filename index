@@ -1,5 +1,15 @@
 Repository: essentials
-Date: 1797882620
+Date: 1797882855
+
+Package: FeatherPad
+Version: 1.6.4-1
+Summary: Lightweight Qt text editor with tabs, highlighting and spell checking (GPL-3.0+)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,clipboard,gui
+Size: 21205580
+SHA256: 3ec8b7632f4ac30174d66563658e86fd454a53bfa15a100130c4dabe17e17a01
+File: packages/FeatherPad-1.6.4-1.okp
 
 Package: LibreOffice
 Version: 26.8.3.1-1
