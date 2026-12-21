@@ -2,9 +2,9 @@
   "dash": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/dash-0.5.12-1.okp",
+    "file": "packages/dash-0.5.12-2.okp",
     "summary": "Debian Almquist shell: a small, fast POSIX shell (BSD licence)",
-    "version": "0.5.12-1"
+    "version": "0.5.12-2"
   },
   "doom": {
     "arch": "x86_64",
@@ -16,8 +16,8 @@
   "toybox": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/toybox-0.8.12-1.okp",
+    "file": "packages/toybox-0.8.12-2.okp",
     "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort... (0BSD)",
-    "version": "0.8.12-1"
+    "version": "0.8.12-2"
   }
 }
