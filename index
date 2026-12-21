@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797841405
+Date: 1797881969
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -151,6 +151,36 @@ Size: 11172576
 SHA256: cbcc69f7afd94601083305c348f7e781ca93fc815e6f9922c25c287f652c6f64
 File: packages/file-5.48-1.okp
 
+Package: git
+Version: 2.56.1-1
+Summary: Git version control with HTTP and HTTPS (GPL-2.0-only)
+Depends: dash, git-remote-http, git-remote-https
+Architecture: x86_64
+Permissions: read,write,network
+Size: 4102616
+SHA256: 5a1957bbb19e6eb54cc6f66fcb1866ea86e8ac0d9f1bfd22e0bca1fc834af75a
+File: packages/git-2.56.1-1.okp
+
+Package: git-remote-http
+Version: 2.56.1-1
+Summary: Git HTTP transport helper (GPL-2.0-only)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network
+Size: 2168152
+SHA256: 86d7bb8582aea977de0b93ddbee6ecd77d56133de7dd8194661887fe5e031eff
+File: packages/git-remote-http-2.56.1-1.okp
+
+Package: git-remote-https
+Version: 2.56.1-1
+Summary: Git HTTPS transport helper (GPL-2.0-only)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network
+Size: 2168152
+SHA256: 65d323aea5b7605cdc02130b8928240c16d5a80d17333e94142d578b54b8352a
+File: packages/git-remote-https-2.56.1-1.okp
+
 Package: jq
 Version: 1.8.2-1
 Summary: Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)
@@ -190,6 +220,16 @@ Permissions: read,write
 Size: 219016
 SHA256: ec00ac9a2920ab5a162ed5085852018d71033a74f28e67eab8a7e3df9bd9ce30
 File: packages/m4-6.7-1.okp
+
+Package: make
+Version: 4.4.1-1
+Summary: GNU make build automation (GPL-3.0-or-later)
+Depends: dash
+Architecture: x86_64
+Permissions: read,write
+Size: 381576
+SHA256: a899a6ad728f1ce67e4d618714ef7ebe888b0c773e0d93db2d473de2a0f6c71c
+File: packages/make-4.4.1-1.okp
 
 Package: mandoc
 Version: 1.14.6-1

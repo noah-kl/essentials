@@ -109,6 +109,31 @@
     "summary": "File type identification with a bundled magic database (BSD)",
     "version": "5.48-1"
   },
+  "git": {
+    "arch": "x86_64",
+    "depends": [
+      "dash",
+      "git-remote-http",
+      "git-remote-https"
+    ],
+    "file": "packages/git-2.56.1-1.okp",
+    "summary": "Git version control with HTTP and HTTPS (GPL-2.0-only)",
+    "version": "2.56.1-1"
+  },
+  "git-remote-http": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/git-remote-http-2.56.1-1.okp",
+    "summary": "Git HTTP transport helper (GPL-2.0-only)",
+    "version": "2.56.1-1"
+  },
+  "git-remote-https": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/git-remote-https-2.56.1-1.okp",
+    "summary": "Git HTTPS transport helper (GPL-2.0-only)",
+    "version": "2.56.1-1"
+  },
   "jq": {
     "arch": "x86_64",
     "depends": [],
@@ -136,6 +161,15 @@
     "file": "packages/m4-6.7-1.okp",
     "summary": "Portable OpenBSD m4 macro processor (BSD and ISC)",
     "version": "6.7-1"
+  },
+  "make": {
+    "arch": "x86_64",
+    "depends": [
+      "dash"
+    ],
+    "file": "packages/make-4.4.1-1.okp",
+    "summary": "GNU make build automation (GPL-3.0-or-later)",
+    "version": "4.4.1-1"
   },
   "mandoc": {
     "arch": "x86_64",
