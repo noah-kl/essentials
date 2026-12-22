@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797908861
+Date: 1797914613
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -32,14 +32,14 @@ SHA256: b29224f428bf10a71499f9941f16ea790ec0e4c1c5ee55e6fe9d72fdfce65f8c
 File: packages/b3sum-1.8.7-1.okp
 
 Package: bash
-Version: 5.3.20-2
+Version: 5.3.20-3
 Summary: GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 1508520
-SHA256: 7e40e1645dd7b82c7e734e7416fd16e6c2b7d78faa3c4cdee4041b37b0ed87ff
-File: packages/bash-5.3.20-2.okp
+SHA256: 8ed64a764abab952db4c029210c892bd0c6ef03ddd05976a97ad6d8b1b3a8e74
+File: packages/bash-5.3.20-3.okp
 
 Package: bc
 Version: 7.0.3-1
@@ -122,14 +122,14 @@ SHA256: 8e37959d3358d1f674d31460a2bbf7342eedb2164dca789d25f161e6f3cc93d0
 File: packages/curl-8.23.0-1.okp
 
 Package: dash
-Version: 0.5.12-3
+Version: 0.5.12-4
 Summary: Debian Almquist shell: a small, fast POSIX shell (BSD licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 279920
-SHA256: 1e807a01dbc05b035fb408cf6e6d8f72ee6c18c4183da76f4d34bbae6f6c413f
-File: packages/dash-0.5.12-3.okp
+SHA256: 4757c8a2aa851f87c24e89456796b4b3892a3a8fb0bfb78cc36ee7b501f798de
+File: packages/dash-0.5.12-4.okp
 
 Package: dc
 Version: 7.0.3-1
@@ -292,14 +292,24 @@ SHA256: eb370fc8082296c9e3ed7e453223b05a4e93372f09e0de980d65473e82cc5a2b
 File: packages/nano-9.4-2.okp
 
 Package: okTerm
-Version: 0.2-1
+Version: 0.2-2
 Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback; runs bash (MIT/OFL parts)
-Depends: bash, dash, toybox
+Depends: bash, dash, toybox, oktools
 Architecture: x86_64
 Permissions: read,write,clipboard,gui
-Size: 811508
-SHA256: 8ff1d07ead0c965cc3317ab87a026ece52d40262a8883449e8d98089327b0275
-File: packages/okTerm-0.2-1.okp
+Size: 815604
+SHA256: 3a287eed56a1492587a058d37c3701985f7a9c8b1865f5ce8a44c3cf83d9629e
+File: packages/okTerm-0.2-2.okp
+
+Package: oktools
+Version: 0.1-1
+Summary: okOS commands for the terminal: help, launch and open
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 103232
+SHA256: 91a68fa334ddc2d1e673c8fbdd8f8c723fddec0734bcff1983ac88a4ae593907
+File: packages/oktools-0.1-1.okp
 
 Package: python3
 Version: 3.13.18-1
@@ -332,14 +342,14 @@ SHA256: 6981159b008fa17547b4c205bd2499e7fc4e0bc0c010dd3ff62970bd4fca19ef
 File: packages/sql-3.54.1-1.okp
 
 Package: toybox
-Version: 0.8.12-4
+Version: 0.8.12-5
 Summary: About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 611608
-SHA256: 1d35a176522a872b3845a6e2c10906399cbd064cd02636b3afbe48cf37b08b0b
-File: packages/toybox-0.8.12-4.okp
+SHA256: 47e91166eebaa5e90286b5f74caa47cd4ff9b468ff78df3ac565a0124df5666f
+File: packages/toybox-0.8.12-5.okp
 
 Package: tput
 Version: 6.6-1
