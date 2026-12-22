@@ -109,6 +109,20 @@
     "summary": "DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD",
     "version": "0.1-1"
   },
+  "e1000": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/e1000-6.18.70-1.okp",
+    "summary": "Linux driver for Intel PCI gigabit adapters (GPL-2.0; needs okOS with driver installing)",
+    "version": "6.18.70-1"
+  },
+  "e1000e": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/e1000e-6.18.70-1.okp",
+    "summary": "Linux driver for Intel PCIe gigabit adapters: 8257x, 8258x, I217-I219 (GPL-2.0)",
+    "version": "6.18.70-1"
+  },
   "ed": {
     "arch": "x86_64",
     "depends": [],
@@ -147,6 +161,13 @@
     "file": "packages/git-remote-https-2.56.1-2.okp",
     "summary": "Git HTTPS transport helper (GPL-2.0-only)",
     "version": "2.56.1-2"
+  },
+  "igb": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/igb-6.18.70-1.okp",
+    "summary": "Linux driver for Intel 82575/82576/82580, I350, I210, I211 (GPL-2.0)",
+    "version": "6.18.70-1"
   },
   "jq": {
     "arch": "x86_64",
@@ -245,6 +266,13 @@
     "file": "packages/qjs-2026-06-04-1.okp",
     "summary": "QuickJS JavaScript interpreter with a line-based prompt (MIT)",
     "version": "2026-06-04-1"
+  },
+  "r8169": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/r8169-6.18.70-1.okp",
+    "summary": "Linux driver for Realtek RTL8169/8168/8111/8125/8126, untested on hardware (GPL-2.0)",
+    "version": "6.18.70-1"
   },
   "sql": {
     "arch": "x86_64",

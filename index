@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797920721
+Date: 1797926457
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -151,6 +151,26 @@ Size: 561168
 SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
 File: packages/doom-0.1-1.okp
 
+Package: e1000
+Version: 6.18.70-1
+Summary: Linux driver for Intel PCI gigabit adapters (GPL-2.0; needs okOS with driver installing)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 140000
+SHA256: 7c6d53beb841a8934513564dd98667557a4792f822c6ec476a2e1304b515e724
+File: packages/e1000-6.18.70-1.okp
+
+Package: e1000e
+Version: 6.18.70-1
+Summary: Linux driver for Intel PCIe gigabit adapters: 8257x, 8258x, I217-I219 (GPL-2.0)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 221872
+SHA256: afc2e8b4ecaf9b091764bf3e2cc4296166524829add91ac61eec3dd71e830128
+File: packages/e1000e-6.18.70-1.okp
+
 Package: ed
 Version: 7.4-1
 Summary: Portable OpenBSD line editor (BSD and ISC)
@@ -200,6 +220,16 @@ Permissions: read,write,network
 Size: 2213480
 SHA256: aaff53649eaf095769e8a1cbc2658a61b74e64fa582be4e3fdb4e67bc11b13cb
 File: packages/git-remote-https-2.56.1-2.okp
+
+Package: igb
+Version: 6.18.70-1
+Summary: Linux driver for Intel 82575/82576/82580, I350, I210, I211 (GPL-2.0)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 201536
+SHA256: 4237f05e8fefcd756a44f148d3a2fe0e68f2399b5490b4fb2c0d9e3e37538792
+File: packages/igb-6.18.70-1.okp
 
 Package: jq
 Version: 1.8.2-2
@@ -330,6 +360,16 @@ Permissions: read,write
 Size: 1246312
 SHA256: 7ace7d4ea45316b3a73f8791e488b1d0ea78ad5c41aa889886764342fc72626c
 File: packages/qjs-2026-06-04-1.okp
+
+Package: r8169
+Version: 6.18.70-1
+Summary: Linux driver for Realtek RTL8169/8168/8111/8125/8126, untested on hardware (GPL-2.0)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 292512
+SHA256: 2a4b4bfe2834286cbe4f1089099a86ee6320fd2edb3aea8a24dbbcfa9de97c7f
+File: packages/r8169-6.18.70-1.okp
 
 Package: sql
 Version: 3.54.1-1

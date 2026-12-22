@@ -114,5 +114,9 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   inside the package.
 - bash, less, nano, tput and okTerm carry their licence texts in a pack
   inside the package as well.
+- e1000, e1000e, igb and r8169: network drivers from Linux 6.18.70 with okOS's
+  compatibility layer (GPL-2.0). `pkg` asks for an administrator's password
+  to install one. r8169 has not been tested on its hardware. Corresponding
+  source: [e1000](packages/e1000-6.18.70-1-source.tar.gz), [e1000e](packages/e1000e-6.18.70-1-source.tar.gz), [igb](packages/igb-6.18.70-1-source.tar.gz), [r8169](packages/r8169-6.18.70-1-source.tar.gz).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.
