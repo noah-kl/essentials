@@ -101,7 +101,7 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-1-source.zip):
   the upstream archives, the okOS patch and build files, and licence notices.
 - bash 5.3 with official patches 1–20 (GPL-3.0-or-later), linked statically
-  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-3-source.tar.gz) (earlier: [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
+  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-4-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
   the upstream archive, the patches, the okOS prompt patch and build script.
 - less (GPL-3.0-or-later or the Less License), with ncurses.
   [Corresponding source](packages/less-710-2-source.tar.gz) (earlier: [710-1](packages/less-710-1-source.tar.gz))

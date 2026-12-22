@@ -26,9 +26,9 @@
   "bash": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/bash-5.3.20-3.okp",
+    "file": "packages/bash-5.3.20-4.okp",
     "summary": "GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)",
-    "version": "5.3.20-3"
+    "version": "5.3.20-4"
   },
   "bc": {
     "arch": "x86_64",
@@ -91,9 +91,9 @@
   "dash": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/dash-0.5.12-4.okp",
+    "file": "packages/dash-0.5.12-5.okp",
     "summary": "Debian Almquist shell: a small, fast POSIX shell (BSD licence)",
-    "version": "0.5.12-4"
+    "version": "0.5.12-5"
   },
   "dc": {
     "arch": "x86_64",
@@ -228,9 +228,9 @@
   "oktools": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/oktools-0.1-1.okp",
-    "summary": "okOS commands for the terminal: help, launch and open",
-    "version": "0.1-1"
+    "file": "packages/oktools-0.2-1.okp",
+    "summary": "okOS commands for the terminal: help, launch, open, ps, net, power, volume, version, lock, logout, reboot, shutdown",
+    "version": "0.2-1"
   },
   "python3": {
     "arch": "x86_64",
@@ -256,9 +256,9 @@
   "toybox": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/toybox-0.8.12-5.okp",
+    "file": "packages/toybox-0.8.12-6.okp",
     "summary": "About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)",
-    "version": "0.8.12-5"
+    "version": "0.8.12-6"
   },
   "tput": {
     "arch": "x86_64",
