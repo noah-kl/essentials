@@ -1,15 +1,15 @@
 Repository: essentials
-Date: 1797931970
+Date: 1797951901
 
 Package: FeatherPad
-Version: 1.6.4-1
+Version: 1.6.4-2
 Summary: Lightweight Qt text editor with tabs, highlighting and spell checking (GPL-3.0+)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,clipboard,gui
-Size: 21205580
-SHA256: 3ec8b7632f4ac30174d66563658e86fd454a53bfa15a100130c4dabe17e17a01
-File: packages/FeatherPad-1.6.4-1.okp
+Size: 21263196
+SHA256: 89a3d51940d43a570aae0015211f94cfeb3bc7c8eff468e36a6d35ffef653b8b
+File: packages/FeatherPad-1.6.4-2.okp
 
 Package: LibreOffice
 Version: 26.8.3.1-1
@@ -22,134 +22,134 @@ SHA256: 3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22
 File: https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp
 
 Package: b3sum
-Version: 1.8.7-1
+Version: 1.8.7-2
 Summary: BLAKE3 checksums for files and stdin (CC0 library, MIT CLI)
 Depends: 
 Architecture: x86_64
 Permissions: read
-Size: 119616
-SHA256: b29224f428bf10a71499f9941f16ea790ec0e4c1c5ee55e6fe9d72fdfce65f8c
-File: packages/b3sum-1.8.7-1.okp
+Size: 127808
+SHA256: cccc7ba53140b554b12e8a2dfd2df0c73a5eaa58df18ea5052971b436081e8d1
+File: packages/b3sum-1.8.7-2.okp
 
 Package: bash
-Version: 5.3.20-4
+Version: 5.3.20-5
 Summary: GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 1508520
-SHA256: 12bfecffb1012ad9c29f271c356944326c961ea50d852abf913c0ceda5746fb9
-File: packages/bash-5.3.20-4.okp
+SHA256: df5f6f15f5eed7ac74101a4ce56db069a5bc342de1c52f71b531c50c35f80b57
+File: packages/bash-5.3.20-5.okp
 
 Package: bc
-Version: 7.0.3-1
+Version: 7.0.3-2
 Summary: Arbitrary-precision calculator language (BSD-2-Clause)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 258960
-SHA256: 18821186d631e4f53694c501c6b286fa5794260c8c8c1ccc4c120b0f5394961f
-File: packages/bc-7.0.3-1.okp
+Size: 267136
+SHA256: 1ccb425e49fde859ecb568186cd7572b2b4214af401b398c45a17e614e1fd182
+File: packages/bc-7.0.3-2.okp
 
 Package: bmake
-Version: 20260912-1
+Version: 20260912-2
 Summary: Portable NetBSD make with bundled system makefiles (BSD)
 Depends: dash
 Architecture: x86_64
 Permissions: read,write
-Size: 893448
-SHA256: 28c70438017a2e980c461b7a88c2d444cffdbceca13ab43cfed65cfd6b4e0396
-File: packages/bmake-20260912-1.okp
+Size: 930312
+SHA256: f49783d876e101ba1dd7b68a5b5c19470c26e9aadd2df28729f0e6adba2cad20
+File: packages/bmake-20260912-2.okp
 
 Package: bsdcpio
-Version: 3.8.11-1
+Version: 3.8.11-2
 Summary: Read and create cpio archives (libarchive BSD-2-Clause)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 962560
-SHA256: 5b22e2fca72eefcd1973fc2288b0b22246b3158faca119ab31b5a09b862ad251
-File: packages/bsdcpio-3.8.11-1.okp
+Size: 991504
+SHA256: 33ecc90c0b2a8e108dc4aea80c546f2b068d34a7c5cdd4e058b7fe65bbb6061a
+File: packages/bsdcpio-3.8.11-2.okp
 
 Package: bsdtar
-Version: 3.8.11-1
+Version: 3.8.11-2
 Summary: Read and create tar and ZIP archives (libarchive BSD-2-Clause)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 1044480
-SHA256: 85e172099f4740d19ddf00379b136213794aff360a4ceff1f57c275d742f1f70
-File: packages/bsdtar-3.8.11-1.okp
+Size: 1077536
+SHA256: f84882796aad163625c814591d13cb47cc326cd4dd6c50efd92312d6b14d7267
+File: packages/bsdtar-3.8.11-2.okp
 
 Package: byacc
-Version: 20260126-1
+Version: 20260126-2
 Summary: Berkeley Yacc parser generator (public domain)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 255336
-SHA256: 24106a3809d3a9594ff1ec275366c2d08fa90b9c2b8506f8f5f321389df94815
-File: packages/byacc-20260126-1.okp
+Size: 259448
+SHA256: 092eb660d27c89940cfc14354de5de61a275da8d18db08393f9abf4ec2d0785a
+File: packages/byacc-20260126-2.okp
 
 Package: bzip2
-Version: 1.0.8-1
+Version: 1.0.8-2
 Summary: bzip2 compression and decompression (BSD-style bzip2 licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 200592
-SHA256: 7330661ba16e00d0f5858bc98bf1caf465e0a55274127e9803d2eb88b30b3bfa
-File: packages/bzip2-1.0.8-1.okp
+Size: 208768
+SHA256: 8ebd0cf42474d09f2ca65d125d49d97fc3adbbb514ac9ba6570eee8905a8b1e8
+File: packages/bzip2-1.0.8-2.okp
 
 Package: cmark
-Version: 0.31.2-1
+Version: 0.31.2-2
 Summary: Convert CommonMark to HTML and other text formats (BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read
-Size: 234336
-SHA256: 4f8bb5c61c5c35555e154d703cd3f6b144674ce1bdc57dccb7778350023a10e8
-File: packages/cmark-0.31.2-1.okp
+Size: 246608
+SHA256: 00c4a4b22e1b6463af1994d7e80d6d67f0710f82408d3aef2faa942219746d7a
+File: packages/cmark-0.31.2-2.okp
 
 Package: curl
-Version: 8.23.0-1
+Version: 8.23.0-2
 Summary: HTTP and HTTPS transfer client with the okOS CA bundle (curl licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
-Size: 1350024
-SHA256: 8e37959d3358d1f674d31460a2bbf7342eedb2164dca789d25f161e6f3cc93d0
-File: packages/curl-8.23.0-1.okp
+Size: 1386872
+SHA256: 030cc2b8f845bc647cf6d7ced2f043a898a657f0957560cd6acc9da35ae621f6
+File: packages/curl-8.23.0-2.okp
 
 Package: dash
-Version: 0.5.12-5
+Version: 0.5.12-6
 Summary: Debian Almquist shell: a small, fast POSIX shell (BSD licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 284016
-SHA256: 4e2f1b831e1a43652bc98ee61db2e0427425370ff706ae06ffaea2fcbe567e15
-File: packages/dash-0.5.12-5.okp
+SHA256: 309a55738c48f4553aeae7791906ba701fdc6290bf314fbce4f19936e3a02247
+File: packages/dash-0.5.12-6.okp
 
 Package: dc
-Version: 7.0.3-1
+Version: 7.0.3-2
 Summary: Arbitrary-precision reverse Polish calculator (BSD-2-Clause)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 258960
-SHA256: a958296be1e2100b6c7ef29332b9781e269fe8b0ee20a009a5301c6682a86424
-File: packages/dc-7.0.3-1.okp
+Size: 267136
+SHA256: e4104c99581c5a0866a68d694418387067dc156dd853b7ec2bf509fe75986bfb
+File: packages/dc-7.0.3-2.okp
 
 Package: doom
-Version: 0.1-1
+Version: 0.1-2
 Summary: DOOM engine (doomgeneric e257a09, GPL-2.0+; source in packages/doom-DOOM-SOURCE.zip); needs a DOOM1.WAD
 Depends: 
 Architecture: x86_64
 Permissions: read,write,gui,audio
-Size: 561168
-SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
-File: packages/doom-0.1-1.okp
+Size: 597904
+SHA256: 6fc0fa7cbb160cad9645c7778c7c9fdaac60d297c6a37a78c0d46ca2124dd4a2
+File: packages/doom-0.1-2.okp
 
 Package: e1000
 Version: 6.18.70-2
@@ -172,54 +172,54 @@ SHA256: 61817d47db0dbaae6fa7612e603e75998cb8f88a93230782929608e1ddb2aef2
 File: packages/e1000e-6.18.70-2.okp
 
 Package: ed
-Version: 7.4-1
+Version: 7.4-2
 Summary: Portable OpenBSD line editor (BSD and ISC)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 197480
-SHA256: 8348cbf96e77a23589c05ff147e5213e8d88efe11aab5cdce567f051ff1f0018
-File: packages/ed-7.4-1.okp
+Size: 205688
+SHA256: be76373ccdf7a19152d18c776b020f896c7bdbc18e7817d7cec6012d95eb276a
+File: packages/ed-7.4-2.okp
 
 Package: file
-Version: 5.48-1
+Version: 5.48-2
 Summary: File type identification with a bundled magic database (BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 11172576
-SHA256: cbcc69f7afd94601083305c348f7e781ca93fc815e6f9922c25c287f652c6f64
-File: packages/file-5.48-1.okp
+Size: 11226096
+SHA256: 52bb2c255a761a602cc8addb855181c07a77eeacef2a2293ccc59418a39d5cb0
+File: packages/file-5.48-2.okp
 
 Package: git
-Version: 2.56.1-2
+Version: 2.56.1-3
 Summary: Git version control with HTTP and HTTPS (GPL-2.0-only)
 Depends: dash, git-remote-http, git-remote-https
 Architecture: x86_64
 Permissions: read,write,network
 Size: 4156152
-SHA256: 1e4b0d5f8515dcbc38b122db9b242808102f357e649888aaa78b7decae847ca1
-File: packages/git-2.56.1-2.okp
+SHA256: 42050495333db301eaa5672e67f5d55774b2c821bff111f592b4d2ed97566b5f
+File: packages/git-2.56.1-3.okp
 
 Package: git-remote-http
-Version: 2.56.1-2
+Version: 2.56.1-3
 Summary: Git HTTP transport helper (GPL-2.0-only)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 2213480
-SHA256: 55c658cb7ddb0a1f298ed67b7e812146bf0b61a02457d8ae651d5bf9ec6d8faa
-File: packages/git-remote-http-2.56.1-2.okp
+SHA256: 6640dfdc19c31e493d48fb4cd91aa7fd5ef8ffe618e4fdd87ab93bc171220828
+File: packages/git-remote-http-2.56.1-3.okp
 
 Package: git-remote-https
-Version: 2.56.1-2
+Version: 2.56.1-3
 Summary: Git HTTPS transport helper (GPL-2.0-only)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 2213480
-SHA256: aaff53649eaf095769e8a1cbc2658a61b74e64fa582be4e3fdb4e67bc11b13cb
-File: packages/git-remote-https-2.56.1-2.okp
+SHA256: 9246a1cd3018d4e66c659b338b137b6808b6a0afa8fe1db386b344969aefdec9
+File: packages/git-remote-https-2.56.1-3.okp
 
 Package: igb
 Version: 6.18.70-2
@@ -252,134 +252,134 @@ SHA256: faa13794954b9cae05265023ef3d2e7bb144a8912e511042aa998179006cd703
 File: packages/iwlwifi-firmware-20261124-1.okp
 
 Package: jq
-Version: 1.8.2-2
+Version: 1.8.2-3
 Summary: Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 1060792
-SHA256: dde59465a936182e3a24a4756949020a8d19b727495e96503dabf94e4aaff093
-File: packages/jq-1.8.2-2.okp
+SHA256: 234b365a85ce596025142530eee4f717f9b36e86f124b72e168193850d6586ac
+File: packages/jq-1.8.2-3.okp
 
 Package: less
-Version: 710-2
+Version: 710-3
 Summary: The less pager: page, search and scroll through text (GPL-3.0+ or Less License)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 589584
-SHA256: 649489d5d987744a10a6f5d1f8cc2ec67d5a9f2d3ccc025f4967e55d38e46642
-File: packages/less-710-2.okp
+SHA256: 5658728a784a3b2d2d695cc10d1f507a6c42d04a3069f64d7952ee5f680619e2
+File: packages/less-710-3.okp
 
 Package: lua
-Version: 5.5.1-1
+Version: 5.5.1-2
 Summary: Lua interpreter for scripts and interactive use (MIT)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 385480
-SHA256: e7e1e1696f2bb7b9335ea5d193f28493487a6e7b3f3b444b2bd476d9d1cbff39
-File: packages/lua-5.5.1-1.okp
+Size: 430136
+SHA256: 11fda0c76409344dba22aac6ac9158e67015d8a1af152830850d6248e8375fb6
+File: packages/lua-5.5.1-2.okp
 
 Package: lz4
-Version: 1.11.1-1
+Version: 1.11.1-2
 Summary: LZ4 compression and decompression (GPL-2.0-only CLI; BSD-2-Clause library)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 316240
-SHA256: 2fd065cc9a17f48a638a0d5a0ee992c7b690cf2c044b1d53f55507469691bd51
-File: packages/lz4-1.11.1-1.okp
+Size: 336736
+SHA256: 41d8cbec1bd561e40cde2979c688431ab2f8defb34ffccffca09be5e430cb0a1
+File: packages/lz4-1.11.1-2.okp
 
 Package: m4
-Version: 6.7-1
+Version: 6.7-2
 Summary: Portable OpenBSD m4 macro processor (BSD and ISC)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 219016
-SHA256: ec00ac9a2920ab5a162ed5085852018d71033a74f28e67eab8a7e3df9bd9ce30
-File: packages/m4-6.7-1.okp
+Size: 231304
+SHA256: dafda29ae66d97f4c774e4fc34b9c5e38606e576f4d7b444182fec7b74762846
+File: packages/m4-6.7-2.okp
 
 Package: make
-Version: 4.4.1-1
+Version: 4.4.1-2
 Summary: GNU make build automation (GPL-3.0-or-later)
 Depends: dash
 Architecture: x86_64
 Permissions: read,write
-Size: 381576
-SHA256: a899a6ad728f1ce67e4d618714ef7ebe888b0c773e0d93db2d473de2a0f6c71c
-File: packages/make-4.4.1-1.okp
+Size: 430984
+SHA256: 33787951b602e329264956b1486793f3048527ded637ca2b59b7255f11b77011
+File: packages/make-4.4.1-2.okp
 
 Package: mandoc
-Version: 1.14.6-1
+Version: 1.14.6-2
 Summary: Plain-text rendering of man and mdoc sources (ISC and BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 695264
-SHA256: c674d850a9716e35843ed1e8c9febfa29732c5ba0efa54494787f7d4f37d76d7
-File: packages/mandoc-1.14.6-1.okp
+Size: 736224
+SHA256: d524e40e73ec1663a665d144a362abb27812bb6233936900fe5a0b94cd5b9d2c
+File: packages/mandoc-1.14.6-2.okp
 
 Package: micropython
-Version: 1.29.0-1
+Version: 1.29.0-2
 Summary: Minimal Unix MicroPython interpreter (MIT)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 250736
-SHA256: 559ed90ce343674934a430664ab9f392b32416c7ad406785f896e6f34b5599d1
-File: packages/micropython-1.29.0-1.okp
+Size: 263024
+SHA256: 91a3f514b622c9e4b8115d27a5b4cb82686d53bdd236a1c82030f8cae6ad2598
+File: packages/micropython-1.29.0-2.okp
 
 Package: nano
-Version: 9.4-2
+Version: 9.4-3
 Summary: GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 970624
-SHA256: eb370fc8082296c9e3ed7e453223b05a4e93372f09e0de980d65473e82cc5a2b
-File: packages/nano-9.4-2.okp
+SHA256: 030c9a97cb9a0410a3dfb0a69b08ecdb0140bc495fae9f64cb74d877e0187afd
+File: packages/nano-9.4-3.okp
 
 Package: okTerm
-Version: 0.2-2
+Version: 0.2-3
 Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback; runs bash (MIT/OFL parts)
 Depends: bash, dash, toybox, oktools
 Architecture: x86_64
 Permissions: read,write,clipboard,gui
 Size: 815604
-SHA256: 3a287eed56a1492587a058d37c3701985f7a9c8b1865f5ce8a44c3cf83d9629e
-File: packages/okTerm-0.2-2.okp
+SHA256: 549a06e0f1babbd39bba615a7cba90e50a235e22045e6c08c3d1e187800e1107
+File: packages/okTerm-0.2-3.okp
 
 Package: oktools
-Version: 0.2-1
+Version: 0.2-2
 Summary: okOS commands for the terminal: help, launch, open, ps, net, power, volume, version, lock, logout, reboot, shutdown
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 111424
-SHA256: 6d257df61d1af57f800ad36354f6f38f6101dfbbb8e14c3d1027a5d68ed2a80e
-File: packages/oktools-0.2-1.okp
+SHA256: 2cd8988693ed1dff5075a4c0464ed5a2fea746a7e6219510b427be5e3ed06285
+File: packages/oktools-0.2-2.okp
 
 Package: python3
-Version: 3.13.18-1
+Version: 3.13.18-2
 Summary: CPython interpreter with bundled standard library (Python licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 17774448
-SHA256: a99ad0444bbc619fd4d1792277791a1bb91b46ac3660c04d9bb9240724de45ff
-File: packages/python3-3.13.18-1.okp
+Size: 17833136
+SHA256: 8b44a2a4788493cb3b149f3b6148fc388a1b4fd44c661e3660830d85d0729007
+File: packages/python3-3.13.18-2.okp
 
 Package: qjs
-Version: 2026-06-04-1
+Version: 2026-06-04-2
 Summary: QuickJS JavaScript interpreter with a line-based prompt (MIT)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 1246312
-SHA256: 7ace7d4ea45316b3a73f8791e488b1d0ea78ad5c41aa889886764342fc72626c
-File: packages/qjs-2026-06-04-1.okp
+Size: 1283192
+SHA256: 61e348f05f839962b11ce67447af97680ba0fbfa67d3781323d6f5e7e2aa823d
+File: packages/qjs-2026-06-04-2.okp
 
 Package: r8169
 Version: 6.18.70-2
@@ -392,81 +392,81 @@ SHA256: 9306bc9a973a84c0c2d83d63329811f960f293d7d5e63271d7b430624b399536
 File: packages/r8169-6.18.70-2.okp
 
 Package: sql
-Version: 3.54.1-1
+Version: 3.54.1-2
 Summary: SQLite command-line shell and embedded database engine (public domain)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 1464296
-SHA256: 6981159b008fa17547b4c205bd2499e7fc4e0bc0c010dd3ff62970bd4fca19ef
-File: packages/sql-3.54.1-1.okp
+Size: 1501240
+SHA256: 8e859d90bab6a43c781f42ab04de8cafe542038dded50c99bad3396e83e78efb
+File: packages/sql-3.54.1-2.okp
 
 Package: toybox
-Version: 0.8.12-6
+Version: 0.8.12-7
 Summary: About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 611608
-SHA256: b4d7a4870192a2c7486031a733aeb92e964984591f462b671037c60f1969e422
-File: packages/toybox-0.8.12-6.okp
+SHA256: 62fd19d55cdb35da1c5f331e3f7d6f0afe6b0b7bd6dd027ae511b35e6b19f8c8
+File: packages/toybox-0.8.12-7.okp
 
 Package: tput
-Version: 6.6-1
+Version: 6.6-2
 Summary: ncurses tput: query and set terminal capabilities from scripts (MIT/X11)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 242568
-SHA256: c3e6225725ffc37f96f4a0a3f3cee718833b7e3c049b6f5a5eae0334ce860d7f
-File: packages/tput-6.6-1.okp
+Size: 246664
+SHA256: 9823198f41a803e661321e64db28c904d3cad256ecd35a535fb31c0f6176f82b
+File: packages/tput-6.6-2.okp
 
 Package: tree
-Version: 2.3.2-1
+Version: 2.3.2-2
 Summary: Recursive directory listings (GPL-2.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 211200
-SHA256: 966ee514d9772d0a0800b894e6be8e8fb63fb12141c9795e479bd6b6b0a768aa
-File: packages/tree-2.3.2-1.okp
+Size: 252432
+SHA256: eb56e18500577028b9fd5154a5e6d53f4fc3b8cb8b9e80f616ebb15b9999fdf8
+File: packages/tree-2.3.2-2.okp
 
 Package: unzip
-Version: 6.0-1
+Version: 6.0-2
 Summary: Extract and inspect ZIP archives (Info-ZIP, with Debian maintenance patches)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 271400
-SHA256: 96ac641a253adc8fe925f5cb07d5a34ee6cfc0abd9a599801a8bf24f69fcfda6
-File: packages/unzip-6.0-1.okp
+Size: 316744
+SHA256: 4aa0e2b77f3447c92baceaab4d48d8847170064b619c97e7c24ce1fa7fac3d85
+File: packages/unzip-6.0-2.okp
 
 Package: xz
-Version: 5.8.5-1
+Version: 5.8.5-2
 Summary: XZ and LZMA compression and decompression (0BSD and public domain)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 291992
-SHA256: 78b311f99f9f0e7d74d49a11f517ff8b3da0535f79625307a7ef0438a3b4f55d
-File: packages/xz-5.8.5-1.okp
+Size: 341440
+SHA256: c947dba7eb955423eee316f88a2513c7fa8ba591e015b71d818a01f14638f594
+File: packages/xz-5.8.5-2.okp
 
 Package: zip
-Version: 3.0-1
+Version: 3.0-2
 Summary: Create ZIP archives (Info-ZIP, with Debian maintenance patches)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 329528
-SHA256: 56ac9262831bb467e9c6c6f0dfee841db5395f10115a894de4ec886c99bdd1dc
-File: packages/zip-3.0-1.okp
+Size: 366392
+SHA256: 655df2a3ab3d6bcdf574203a1591f03c64357995f054b5c2f9035f9be36ed299
+File: packages/zip-3.0-2.okp
 
 Package: zstd
-Version: 1.6.0-1
+Version: 1.6.0-2
 Summary: Zstandard compression and decompression (BSD-3-Clause)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 931584
-SHA256: e90e5701876cfcb5dceede69ec91dd95e690dd22c26244f96ca4ffd896a8ec9b
-File: packages/zstd-1.6.0-1.okp
+Size: 952080
+SHA256: 47a93ef776d4df244a92136ad2d927c46120979758ba858378cc362c8fa64776
+File: packages/zstd-1.6.0-2.okp

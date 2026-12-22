@@ -58,7 +58,7 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - bzip2 (BSD-style bzip2 licence).
   [Licence notices](packages/bzip2-1.0.8-1-notices.zip)
 - lz4 (GPL-2.0-only CLI, BSD-2-Clause library).
-  [Corresponding source](packages/lz4-1.11.1-1-source.tar.gz)
+  [Corresponding source](packages/lz4-1.11.1-2-source.tar.gz)
   and [licence notices](packages/lz4-1.11.1-1-notices.zip).
 - bsdtar and bsdcpio (libarchive, BSD-2-Clause).
   [Licence notices](packages/libarchive-3.8.11-1-notices.zip)
@@ -73,12 +73,12 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   [Licence notices](packages/mandoc-1.14.6-1-notices.zip)
 - qjs (QuickJS, MIT). [Licence notices](packages/qjs-2026-06-04-1-notices.zip)
 - MicroPython (MIT). [Licence notices](packages/micropython-1.29.0-1-notices.zip)
-- tree (GPL-2.0-or-later). [Corresponding source](packages/tree-2.3.2-1-source.tar.gz)
+- tree (GPL-2.0-or-later). [Corresponding source](packages/tree-2.3.2-2-source.tar.gz)
   and [licence notices](packages/tree-2.3.2-1-notices.zip).
-- GNU make (GPL-3.0-or-later). [Corresponding source](packages/make-4.4.1-1-source.tar.gz)
+- GNU make (GPL-3.0-or-later). [Corresponding source](packages/make-4.4.1-2-source.tar.gz)
 - Git and its HTTP(S) helpers (Git GPL-2.0-only, libcurl curl licence, Mbed TLS
   GPL-2.0-or-later option, zlib licence, Mozilla CA data MPL-2.0).
-  [Corresponding source](packages/git-2.56.1-2-source.tar.gz)
+  [Corresponding source](packages/git-2.56.1-3-source.tar.gz)
 - CPython (Python licence) includes its standard library and zlib.
   [Licence notices and port changes](packages/python3-3.13.18-1-notices.zip)
 - cmark (BSD). [Licence notices](packages/cmark-0.31.2-1-notices.zip)
@@ -87,10 +87,10 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   [Licence notices](packages/b3sum-1.8.7-1-notices.zip)
 - toybox: 0BSD.
 - Lua (MIT) provides the `lua` interpreter. Its
-  [distribution archive](packages/lua-5.5.1-1-distribution.zip) includes the
+  [distribution archive](packages/lua-5.5.1-2-distribution.zip) includes the
   Lua and runtime licence notices.
 - SQLite (public domain) provides the `sql` shell. Its
-  [distribution archive](packages/sql-3.54.1-1-distribution.zip) includes the
+  [distribution archive](packages/sql-3.54.1-2-distribution.zip) includes the
   SQLite and runtime licence notices.
 - The Lua and SQLite okOS adapters use the [okOS MIT licence](packages/okos-port-LICENSE.txt).
 - LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
@@ -98,15 +98,15 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   its release.
 - FeatherPad: GPL-3.0-or-later, linked statically with Qt 6.12.1 (used
   under the GPL-3.0) and hunspell 1.7.6 (MPL-1.1/GPL/LGPL), with the SCOWL
-  en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-1-source.zip):
+  en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-2-source.zip):
   the upstream archives, the okOS patch and build files, and licence notices.
 - bash 5.3 with official patches 1–20 (GPL-3.0-or-later), linked statically
-  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-4-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
+  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-5-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
   the upstream archive, the patches, the okOS prompt patch and build script.
 - less (GPL-3.0-or-later or the Less License), with ncurses.
-  [Corresponding source](packages/less-710-2-source.tar.gz) (earlier: [710-1](packages/less-710-1-source.tar.gz))
+  [Corresponding source](packages/less-710-3-source.tar.gz) (earlier: [710-1](packages/less-710-1-source.tar.gz))
 - GNU nano (GPL-3.0-or-later), with ncurses.
-  [Corresponding source](packages/nano-9.4-2-source.tar.gz) (earlier: [9.4-1](packages/nano-9.4-1-source.tar.gz))
+  [Corresponding source](packages/nano-9.4-3-source.tar.gz) (earlier: [9.4-1](packages/nano-9.4-1-source.tar.gz))
 - tput (ncurses, MIT/X11).
 - oktools (part of okOS).
 - okTerm (okOS, MIT) includes libvterm (MIT), stb_truetype (public domain or
@@ -124,4 +124,4 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - iwlwifi-firmware: Intel's firmware files for it, unmodified, from
   linux-firmware 20261124, under [Intel's licence](packages/iwlwifi-firmware-20261124-1-LICENCE.txt).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
-  `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.
+  `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.
