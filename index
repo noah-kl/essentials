@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797916735
+Date: 1797920721
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -172,44 +172,44 @@ SHA256: cbcc69f7afd94601083305c348f7e781ca93fc815e6f9922c25c287f652c6f64
 File: packages/file-5.48-1.okp
 
 Package: git
-Version: 2.56.1-1
+Version: 2.56.1-2
 Summary: Git version control with HTTP and HTTPS (GPL-2.0-only)
 Depends: dash, git-remote-http, git-remote-https
 Architecture: x86_64
 Permissions: read,write,network
-Size: 4102616
-SHA256: 5a1957bbb19e6eb54cc6f66fcb1866ea86e8ac0d9f1bfd22e0bca1fc834af75a
-File: packages/git-2.56.1-1.okp
+Size: 4156152
+SHA256: 1e4b0d5f8515dcbc38b122db9b242808102f357e649888aaa78b7decae847ca1
+File: packages/git-2.56.1-2.okp
 
 Package: git-remote-http
-Version: 2.56.1-1
+Version: 2.56.1-2
 Summary: Git HTTP transport helper (GPL-2.0-only)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
-Size: 2168152
-SHA256: 86d7bb8582aea977de0b93ddbee6ecd77d56133de7dd8194661887fe5e031eff
-File: packages/git-remote-http-2.56.1-1.okp
+Size: 2213480
+SHA256: 55c658cb7ddb0a1f298ed67b7e812146bf0b61a02457d8ae651d5bf9ec6d8faa
+File: packages/git-remote-http-2.56.1-2.okp
 
 Package: git-remote-https
-Version: 2.56.1-1
+Version: 2.56.1-2
 Summary: Git HTTPS transport helper (GPL-2.0-only)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
-Size: 2168152
-SHA256: 65d323aea5b7605cdc02130b8928240c16d5a80d17333e94142d578b54b8352a
-File: packages/git-remote-https-2.56.1-1.okp
+Size: 2213480
+SHA256: aaff53649eaf095769e8a1cbc2658a61b74e64fa582be4e3fdb4e67bc11b13cb
+File: packages/git-remote-https-2.56.1-2.okp
 
 Package: jq
-Version: 1.8.2-1
+Version: 1.8.2-2
 Summary: Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 1015448
-SHA256: e393bb30a03fdeaec7efb80cba3e309f0ad7f1e9973d3fecbd9cff4b591aca86
-File: packages/jq-1.8.2-1.okp
+Size: 1060792
+SHA256: dde59465a936182e3a24a4756949020a8d19b727495e96503dabf94e4aaff093
+File: packages/jq-1.8.2-2.okp
 
 Package: less
 Version: 710-2

@@ -130,30 +130,30 @@
       "git-remote-http",
       "git-remote-https"
     ],
-    "file": "packages/git-2.56.1-1.okp",
+    "file": "packages/git-2.56.1-2.okp",
     "summary": "Git version control with HTTP and HTTPS (GPL-2.0-only)",
-    "version": "2.56.1-1"
+    "version": "2.56.1-2"
   },
   "git-remote-http": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/git-remote-http-2.56.1-1.okp",
+    "file": "packages/git-remote-http-2.56.1-2.okp",
     "summary": "Git HTTP transport helper (GPL-2.0-only)",
-    "version": "2.56.1-1"
+    "version": "2.56.1-2"
   },
   "git-remote-https": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/git-remote-https-2.56.1-1.okp",
+    "file": "packages/git-remote-https-2.56.1-2.okp",
     "summary": "Git HTTPS transport helper (GPL-2.0-only)",
-    "version": "2.56.1-1"
+    "version": "2.56.1-2"
   },
   "jq": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/jq-1.8.2-1.okp",
+    "file": "packages/jq-1.8.2-2.okp",
     "summary": "Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)",
-    "version": "1.8.2-1"
+    "version": "1.8.2-2"
   },
   "less": {
     "arch": "x86_64",

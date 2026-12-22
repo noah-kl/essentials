@@ -48,7 +48,7 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 
 - dash: BSD licence.
 - jq (MIT) includes decNumber (ICU) and Oniguruma (BSD-2-Clause).
-  [Licence notices](packages/jq-1.8.2-1-notices.zip)
+  [Licence notices](packages/jq-1.8.2-2-notices.zip)
 - curl (curl licence) includes Mbed TLS, zlib and the okOS CA bundle.
   [Licence notices](packages/curl-8.23.0-1-notices.zip)
 - xz (0BSD and public domain).
@@ -78,7 +78,7 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - GNU make (GPL-3.0-or-later). [Corresponding source](packages/make-4.4.1-1-source.tar.gz)
 - Git and its HTTP(S) helpers (Git GPL-2.0-only, libcurl curl licence, Mbed TLS
   GPL-2.0-or-later option, zlib licence, Mozilla CA data MPL-2.0).
-  [Corresponding source](packages/git-2.56.1-1-source.tar.gz)
+  [Corresponding source](packages/git-2.56.1-2-source.tar.gz)
 - CPython (Python licence) includes its standard library and zlib.
   [Licence notices and port changes](packages/python3-3.13.18-1-notices.zip)
 - cmark (BSD). [Licence notices](packages/cmark-0.31.2-1-notices.zip)
