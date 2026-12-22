@@ -26,9 +26,9 @@
   "bash": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/bash-5.3.20-1.okp",
+    "file": "packages/bash-5.3.20-2.okp",
     "summary": "GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)",
-    "version": "5.3.20-1"
+    "version": "5.3.20-2"
   },
   "bc": {
     "arch": "x86_64",
@@ -91,9 +91,9 @@
   "dash": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/dash-0.5.12-2.okp",
+    "file": "packages/dash-0.5.12-3.okp",
     "summary": "Debian Almquist shell: a small, fast POSIX shell (BSD licence)",
-    "version": "0.5.12-2"
+    "version": "0.5.12-3"
   },
   "dc": {
     "arch": "x86_64",
@@ -158,9 +158,9 @@
   "less": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/less-710-1.okp",
+    "file": "packages/less-710-2.okp",
     "summary": "The less pager: page, search and scroll through text (GPL-3.0+ or Less License)",
-    "version": "710-1"
+    "version": "710-2"
   },
   "lua": {
     "arch": "x86_64",
@@ -209,9 +209,9 @@
   "nano": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/nano-9.4-1.okp",
+    "file": "packages/nano-9.4-2.okp",
     "summary": "GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)",
-    "version": "9.4-1"
+    "version": "9.4-2"
   },
   "okTerm": {
     "arch": "x86_64",
@@ -248,9 +248,9 @@
   "toybox": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/toybox-0.8.12-3.okp",
-    "summary": "About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort, stty... (0BSD)",
-    "version": "0.8.12-3"
+    "file": "packages/toybox-0.8.12-4.okp",
+    "summary": "About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)",
+    "version": "0.8.12-4"
   },
   "tput": {
     "arch": "x86_64",

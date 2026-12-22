@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797892666
+Date: 1797908861
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -32,14 +32,14 @@ SHA256: b29224f428bf10a71499f9941f16ea790ec0e4c1c5ee55e6fe9d72fdfce65f8c
 File: packages/b3sum-1.8.7-1.okp
 
 Package: bash
-Version: 5.3.20-1
+Version: 5.3.20-2
 Summary: GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
-Size: 1500328
-SHA256: 93a09a9a5611a83ba59ec98f395644b692453e0e8ddf68eabe0ad06ca5df003f
-File: packages/bash-5.3.20-1.okp
+Size: 1508520
+SHA256: 7e40e1645dd7b82c7e734e7416fd16e6c2b7d78faa3c4cdee4041b37b0ed87ff
+File: packages/bash-5.3.20-2.okp
 
 Package: bc
 Version: 7.0.3-1
@@ -122,14 +122,14 @@ SHA256: 8e37959d3358d1f674d31460a2bbf7342eedb2164dca789d25f161e6f3cc93d0
 File: packages/curl-8.23.0-1.okp
 
 Package: dash
-Version: 0.5.12-2
+Version: 0.5.12-3
 Summary: Debian Almquist shell: a small, fast POSIX shell (BSD licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
-Size: 238960
-SHA256: 65725b310f48d4d75a6c7228ce4c79d0def2272700a687b8afbaafc912b5a57c
-File: packages/dash-0.5.12-2.okp
+Size: 279920
+SHA256: 1e807a01dbc05b035fb408cf6e6d8f72ee6c18c4183da76f4d34bbae6f6c413f
+File: packages/dash-0.5.12-3.okp
 
 Package: dc
 Version: 7.0.3-1
@@ -212,14 +212,14 @@ SHA256: e393bb30a03fdeaec7efb80cba3e309f0ad7f1e9973d3fecbd9cff4b591aca86
 File: packages/jq-1.8.2-1.okp
 
 Package: less
-Version: 710-1
+Version: 710-2
 Summary: The less pager: page, search and scroll through text (GPL-3.0+ or Less License)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 589568
-SHA256: 92e2ecb40a63f6c81576c3e56f3b8cbf055c8a0db2e30e1679eb8a166189214b
-File: packages/less-710-1.okp
+Size: 589584
+SHA256: 649489d5d987744a10a6f5d1f8cc2ec67d5a9f2d3ccc025f4967e55d38e46642
+File: packages/less-710-2.okp
 
 Package: lua
 Version: 5.5.1-1
@@ -282,14 +282,14 @@ SHA256: 559ed90ce343674934a430664ab9f392b32416c7ad406785f896e6f34b5599d1
 File: packages/micropython-1.29.0-1.okp
 
 Package: nano
-Version: 9.4-1
+Version: 9.4-2
 Summary: GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 962432
-SHA256: 6e1f9be1f59c57004ea1c120ce36bc719ff3dbd75c39b01589fe4fe044fb7960
-File: packages/nano-9.4-1.okp
+Size: 970624
+SHA256: eb370fc8082296c9e3ed7e453223b05a4e93372f09e0de980d65473e82cc5a2b
+File: packages/nano-9.4-2.okp
 
 Package: okTerm
 Version: 0.2-1
@@ -332,14 +332,14 @@ SHA256: 6981159b008fa17547b4c205bd2499e7fc4e0bc0c010dd3ff62970bd4fca19ef
 File: packages/sql-3.54.1-1.okp
 
 Package: toybox
-Version: 0.8.12-3
-Summary: About 90 Unix command-line tools in one program: ls, cat, grep, sed, sort, stty... (0BSD)
+Version: 0.8.12-4
+Summary: About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
-Size: 607512
-SHA256: 5c2de166449cb8b82d741ebbb5ec5d343e0844712fea4dd799a68034463ae59e
-File: packages/toybox-0.8.12-3.okp
+Size: 611608
+SHA256: 1d35a176522a872b3845a6e2c10906399cbd064cd02636b3afbe48cf37b08b0b
+File: packages/toybox-0.8.12-4.okp
 
 Package: tput
 Version: 6.6-1
