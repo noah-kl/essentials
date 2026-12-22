@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797926457
+Date: 1797931970
 
 Package: FeatherPad
 Version: 1.6.4-1
@@ -152,24 +152,24 @@ SHA256: db3a4157f2c559ce47df38a8b8478020a50e8c41d5026c34c555c92769f140b6
 File: packages/doom-0.1-1.okp
 
 Package: e1000
-Version: 6.18.70-1
+Version: 6.18.70-2
 Summary: Linux driver for Intel PCI gigabit adapters (GPL-2.0; needs okOS with driver installing)
 Depends: 
 Architecture: x86_64
 Permissions: device
 Size: 140000
-SHA256: 7c6d53beb841a8934513564dd98667557a4792f822c6ec476a2e1304b515e724
-File: packages/e1000-6.18.70-1.okp
+SHA256: 418901e82be351e05bd4bbdf9540e6699e078dc2b177f6172afc714f22bf581a
+File: packages/e1000-6.18.70-2.okp
 
 Package: e1000e
-Version: 6.18.70-1
+Version: 6.18.70-2
 Summary: Linux driver for Intel PCIe gigabit adapters: 8257x, 8258x, I217-I219 (GPL-2.0)
 Depends: 
 Architecture: x86_64
 Permissions: device
 Size: 221872
-SHA256: afc2e8b4ecaf9b091764bf3e2cc4296166524829add91ac61eec3dd71e830128
-File: packages/e1000e-6.18.70-1.okp
+SHA256: 61817d47db0dbaae6fa7612e603e75998cb8f88a93230782929608e1ddb2aef2
+File: packages/e1000e-6.18.70-2.okp
 
 Package: ed
 Version: 7.4-1
@@ -222,14 +222,34 @@ SHA256: aaff53649eaf095769e8a1cbc2658a61b74e64fa582be4e3fdb4e67bc11b13cb
 File: packages/git-remote-https-2.56.1-2.okp
 
 Package: igb
-Version: 6.18.70-1
+Version: 6.18.70-2
 Summary: Linux driver for Intel 82575/82576/82580, I350, I210, I211 (GPL-2.0)
 Depends: 
 Architecture: x86_64
 Permissions: device
-Size: 201536
-SHA256: 4237f05e8fefcd756a44f148d3a2fe0e68f2399b5490b4fb2c0d9e3e37538792
-File: packages/igb-6.18.70-1.okp
+Size: 205632
+SHA256: b405ab2c2d1de752e63fa637bcae6d8d7f9f1ffca628bbf87716495f2cf6f92a
+File: packages/igb-6.18.70-2.okp
+
+Package: iwlwifi
+Version: 6.18.70-1
+Summary: Linux driver for Intel Wi-Fi, 7000 series to AX211; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)
+Depends: iwlwifi-firmware
+Architecture: x86_64
+Permissions: device
+Size: 1362016
+SHA256: 7363e1d1c698b4e4faa277b89e2ebdc67b7d6a6f630e416191a81a848933fe1f
+File: packages/iwlwifi-6.18.70-1.okp
+
+Package: iwlwifi-firmware
+Version: 20261124-1
+Summary: Intel's firmware for the iwlwifi driver (Intel binary licence)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 35834800
+SHA256: faa13794954b9cae05265023ef3d2e7bb144a8912e511042aa998179006cd703
+File: packages/iwlwifi-firmware-20261124-1.okp
 
 Package: jq
 Version: 1.8.2-2
@@ -362,14 +382,14 @@ SHA256: 7ace7d4ea45316b3a73f8791e488b1d0ea78ad5c41aa889886764342fc72626c
 File: packages/qjs-2026-06-04-1.okp
 
 Package: r8169
-Version: 6.18.70-1
+Version: 6.18.70-2
 Summary: Linux driver for Realtek RTL8169/8168/8111/8125/8126, untested on hardware (GPL-2.0)
 Depends: 
 Architecture: x86_64
 Permissions: device
-Size: 292512
-SHA256: 2a4b4bfe2834286cbe4f1089099a86ee6320fd2edb3aea8a24dbbcfa9de97c7f
-File: packages/r8169-6.18.70-1.okp
+Size: 238816
+SHA256: 9306bc9a973a84c0c2d83d63329811f960f293d7d5e63271d7b430624b399536
+File: packages/r8169-6.18.70-2.okp
 
 Package: sql
 Version: 3.54.1-1

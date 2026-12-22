@@ -117,6 +117,11 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - e1000, e1000e, igb and r8169: network drivers from Linux 6.18.70 with okOS's
   compatibility layer (GPL-2.0). `pkg` asks for an administrator's password
   to install one. r8169 has not been tested on its hardware. Corresponding
-  source: [e1000](packages/e1000-6.18.70-1-source.tar.gz), [e1000e](packages/e1000e-6.18.70-1-source.tar.gz), [igb](packages/igb-6.18.70-1-source.tar.gz), [r8169](packages/r8169-6.18.70-1-source.tar.gz).
+  source: [e1000](packages/e1000-6.18.70-2-source.tar.gz), [e1000e](packages/e1000e-6.18.70-2-source.tar.gz), [igb](packages/igb-6.18.70-2-source.tar.gz), [r8169](packages/r8169-6.18.70-2-source.tar.gz).
+- iwlwifi: Linux 6.18.70's driver for Intel Wi-Fi adapters, 7000 series to
+  AX211 (GPL-2.0). It has not been run on a real adapter yet.
+  [Corresponding source](packages/iwlwifi-6.18.70-1-source.tar.gz)
+- iwlwifi-firmware: Intel's firmware files for it, unmodified, from
+  linux-firmware 20261124, under [Intel's licence](packages/iwlwifi-firmware-20261124-1-LICENCE.txt).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-DOOM-SOURCE.zip`. Game data (a WAD) is not included.

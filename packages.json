@@ -112,16 +112,16 @@
   "e1000": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/e1000-6.18.70-1.okp",
+    "file": "packages/e1000-6.18.70-2.okp",
     "summary": "Linux driver for Intel PCI gigabit adapters (GPL-2.0; needs okOS with driver installing)",
-    "version": "6.18.70-1"
+    "version": "6.18.70-2"
   },
   "e1000e": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/e1000e-6.18.70-1.okp",
+    "file": "packages/e1000e-6.18.70-2.okp",
     "summary": "Linux driver for Intel PCIe gigabit adapters: 8257x, 8258x, I217-I219 (GPL-2.0)",
-    "version": "6.18.70-1"
+    "version": "6.18.70-2"
   },
   "ed": {
     "arch": "x86_64",
@@ -165,9 +165,25 @@
   "igb": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/igb-6.18.70-1.okp",
+    "file": "packages/igb-6.18.70-2.okp",
     "summary": "Linux driver for Intel 82575/82576/82580, I350, I210, I211 (GPL-2.0)",
+    "version": "6.18.70-2"
+  },
+  "iwlwifi": {
+    "arch": "x86_64",
+    "depends": [
+      "iwlwifi-firmware"
+    ],
+    "file": "packages/iwlwifi-6.18.70-1.okp",
+    "summary": "Linux driver for Intel Wi-Fi, 7000 series to AX211; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)",
     "version": "6.18.70-1"
+  },
+  "iwlwifi-firmware": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/iwlwifi-firmware-20261124-1.okp",
+    "summary": "Intel's firmware for the iwlwifi driver (Intel binary licence)",
+    "version": "20261124-1"
   },
   "jq": {
     "arch": "x86_64",
@@ -270,9 +286,9 @@
   "r8169": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/r8169-6.18.70-1.okp",
+    "file": "packages/r8169-6.18.70-2.okp",
     "summary": "Linux driver for Realtek RTL8169/8168/8111/8125/8126, untested on hardware (GPL-2.0)",
-    "version": "6.18.70-1"
+    "version": "6.18.70-2"
   },
   "sql": {
     "arch": "x86_64",
