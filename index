@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797951901
+Date: 1797991238
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -330,6 +330,26 @@ Permissions: read,write
 Size: 263024
 SHA256: 91a3f514b622c9e4b8115d27a5b4cb82686d53bdd236a1c82030f8cae6ad2598
 File: packages/micropython-1.29.0-2.okp
+
+Package: mt7921e
+Version: 6.18.70-1
+Summary: Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)
+Depends: mt7921e-firmware
+Architecture: x86_64
+Permissions: device
+Size: 980960
+SHA256: 9082dc8b772a50c523ef515b7bb5f6b1fabd096b9e4d216572eb90affe2fc273
+File: packages/mt7921e-6.18.70-1.okp
+
+Package: mt7921e-firmware
+Version: 20261124-1
+Summary: MediaTek's firmware for the mt7921e driver (MediaTek binary licence)
+Depends: 
+Architecture: x86_64
+Permissions: device
+Size: 3242832
+SHA256: b24532abeaced56620c5e7ff76847fbd52aefde4bee15ce381887ad68bca6626
+File: packages/mt7921e-firmware-20261124-1.okp
 
 Package: nano
 Version: 9.4-3

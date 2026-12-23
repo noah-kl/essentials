@@ -123,5 +123,10 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   [Corresponding source](packages/iwlwifi-6.18.70-1-source.tar.gz)
 - iwlwifi-firmware: Intel's firmware files for it, unmodified, from
   linux-firmware 20261124, under [Intel's licence](packages/iwlwifi-firmware-20261124-1-LICENCE.txt).
+- mt7921e: Linux 6.18.70's driver for MediaTek's MT7921, MT7922 and MT7920
+  Wi-Fi adapters (GPL-2.0). It has not been run on a real adapter yet.
+  [Corresponding source](packages/mt7921e-6.18.70-1-source.tar.gz)
+- mt7921e-firmware: MediaTek's firmware files for it, unmodified, from
+  linux-firmware 20261124, under [MediaTek's licence](packages/mt7921e-firmware-20261124-1-LICENCE.txt).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.

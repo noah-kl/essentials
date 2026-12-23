@@ -243,6 +243,22 @@
     "summary": "Minimal Unix MicroPython interpreter (MIT)",
     "version": "1.29.0-2"
   },
+  "mt7921e": {
+    "arch": "x86_64",
+    "depends": [
+      "mt7921e-firmware"
+    ],
+    "file": "packages/mt7921e-6.18.70-1.okp",
+    "summary": "Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)",
+    "version": "6.18.70-1"
+  },
+  "mt7921e-firmware": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/mt7921e-firmware-20261124-1.okp",
+    "summary": "MediaTek's firmware for the mt7921e driver (MediaTek binary licence)",
+    "version": "20261124-1"
+  },
   "nano": {
     "arch": "x86_64",
     "depends": [],
