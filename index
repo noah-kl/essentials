@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1797991238
+Date: 1798007282
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -232,14 +232,14 @@ SHA256: b405ab2c2d1de752e63fa637bcae6d8d7f9f1ffca628bbf87716495f2cf6f92a
 File: packages/igb-6.18.70-2.okp
 
 Package: iwlwifi
-Version: 6.18.70-1
+Version: 6.18.70-2
 Summary: Linux driver for Intel Wi-Fi, 7000 series to AX211; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)
 Depends: iwlwifi-firmware
 Architecture: x86_64
 Permissions: device
 Size: 1362016
-SHA256: 7363e1d1c698b4e4faa277b89e2ebdc67b7d6a6f630e416191a81a848933fe1f
-File: packages/iwlwifi-6.18.70-1.okp
+SHA256: 44687fcc73851695fa7533046f7efc0d329f2ec17522e6e993ca537b6e491fab
+File: packages/iwlwifi-6.18.70-2.okp
 
 Package: iwlwifi-firmware
 Version: 20261124-1
@@ -332,14 +332,14 @@ SHA256: 91a3f514b622c9e4b8115d27a5b4cb82686d53bdd236a1c82030f8cae6ad2598
 File: packages/micropython-1.29.0-2.okp
 
 Package: mt7921e
-Version: 6.18.70-1
-Summary: Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)
+Version: 6.18.70-2
+Summary: Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; joins WPA2 networks on an MT7921 (GPL-2.0; needs okOS from 2026-12-22 on)
 Depends: mt7921e-firmware
 Architecture: x86_64
 Permissions: device
 Size: 980960
-SHA256: 9082dc8b772a50c523ef515b7bb5f6b1fabd096b9e4d216572eb90affe2fc273
-File: packages/mt7921e-6.18.70-1.okp
+SHA256: 282e9d373753119e5967785834eafaf9fa2142c390476311ff058be69012f963
+File: packages/mt7921e-6.18.70-2.okp
 
 Package: mt7921e-firmware
 Version: 20261124-1

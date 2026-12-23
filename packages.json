@@ -174,9 +174,9 @@
     "depends": [
       "iwlwifi-firmware"
     ],
-    "file": "packages/iwlwifi-6.18.70-1.okp",
+    "file": "packages/iwlwifi-6.18.70-2.okp",
     "summary": "Linux driver for Intel Wi-Fi, 7000 series to AX211; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)",
-    "version": "6.18.70-1"
+    "version": "6.18.70-2"
   },
   "iwlwifi-firmware": {
     "arch": "x86_64",
@@ -248,9 +248,9 @@
     "depends": [
       "mt7921e-firmware"
     ],
-    "file": "packages/mt7921e-6.18.70-1.okp",
-    "summary": "Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; never run on real hardware yet (GPL-2.0; needs okOS from 2026-12-22 on)",
-    "version": "6.18.70-1"
+    "file": "packages/mt7921e-6.18.70-2.okp",
+    "summary": "Linux driver for MediaTek MT7921, MT7922 and MT7920 Wi-Fi; joins WPA2 networks on an MT7921 (GPL-2.0; needs okOS from 2026-12-22 on)",
+    "version": "6.18.70-2"
   },
   "mt7921e-firmware": {
     "arch": "x86_64",
