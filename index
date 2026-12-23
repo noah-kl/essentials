@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798007282
+Date: 1798009248
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -280,6 +280,16 @@ Permissions: read,write
 Size: 430136
 SHA256: 11fda0c76409344dba22aac6ac9158e67015d8a1af152830850d6248e8375fb6
 File: packages/lua-5.5.1-2.okp
+
+Package: luanti
+Version: 5.18.1-1
+Summary: Luanti (formerly Minetest) voxel game engine with Minetest Game (LGPL-2.1+)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network,gui
+Size: 80203820
+SHA256: ab45368b38b51fa1875186312801eb99c9b48ba1237c95ef1270dac5d61e9251
+File: packages/luanti-5.18.1-1.okp
 
 Package: lz4
 Version: 1.11.1-2

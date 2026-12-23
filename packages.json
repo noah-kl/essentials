@@ -206,6 +206,13 @@
     "summary": "Lua interpreter for scripts and interactive use (MIT)",
     "version": "5.5.1-2"
   },
+  "luanti": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/luanti-5.18.1-1.okp",
+    "summary": "Luanti (formerly Minetest) voxel game engine with Minetest Game (LGPL-2.1+)",
+    "version": "5.18.1-1"
+  },
   "lz4": {
     "arch": "x86_64",
     "depends": [],

@@ -128,5 +128,10 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   [Corresponding source](packages/mt7921e-6.18.70-2-source.tar.gz)
 - mt7921e-firmware: MediaTek's firmware files for it, unmodified, from
   linux-firmware 20261124, under [MediaTek's licence](packages/mt7921e-firmware-20261124-1-LICENCE.txt).
+- Luanti 5.18.1 (LGPL-2.1-or-later) with Minetest Game 5.8.0 (LGPL-2.1-or-later
+  and MIT code, Creative Commons media), linked statically with SDL2, Mesa,
+  LLVM, SQLite, zlib, zstd, libpng, libjpeg-turbo, FreeType and libzip. No sound
+  yet. [Corresponding source](packages/luanti-5.18.1-1-source.zip): the upstream
+  archives, the okOS changes and build script, and licence notices.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.
