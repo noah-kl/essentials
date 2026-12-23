@@ -101,16 +101,17 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-2-source.zip):
   the upstream archives, the okOS patch and build files, and licence notices.
 - bash 5.3 with official patches 1–20 (GPL-3.0-or-later), linked statically
-  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-5-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
+  with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-6-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
   the upstream archive, the patches, the okOS prompt patch and build script.
 - less (GPL-3.0-or-later or the Less License), with ncurses.
-  [Corresponding source](packages/less-710-3-source.tar.gz) (earlier: [710-1](packages/less-710-1-source.tar.gz))
+  [Corresponding source](packages/less-710-4-source.tar.gz) (earlier: [710-1](packages/less-710-1-source.tar.gz))
 - GNU nano (GPL-3.0-or-later), with ncurses.
-  [Corresponding source](packages/nano-9.4-3-source.tar.gz) (earlier: [9.4-1](packages/nano-9.4-1-source.tar.gz))
+  [Corresponding source](packages/nano-9.4-4-source.tar.gz) (earlier: [9.4-1](packages/nano-9.4-1-source.tar.gz))
 - tput (ncurses, MIT/X11).
 - oktools (part of okOS).
 - okTerm (okOS, MIT) includes libvterm (MIT), stb_truetype (public domain or
-  MIT) and IBM Plex Mono (SIL OFL 1.1). The licence texts are in a pack
+  MIT), IBM Plex Mono and Noto Emoji (SIL OFL 1.1), DejaVu Sans Mono (Bitstream
+  Vera and Arev licences) and Droid Sans Fallback (Apache-2.0). The licence texts are in a pack
   inside the package.
 - bash, less, nano, tput and okTerm carry their licence texts in a pack
   inside the package as well.
@@ -131,7 +132,7 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - Luanti 5.18.1 (LGPL-2.1-or-later) with Minetest Game 5.8.0 (LGPL-2.1-or-later
   and MIT code, Creative Commons media), linked statically with SDL2, Mesa,
   LLVM, SQLite, zlib, zstd, libpng, libjpeg-turbo, FreeType and libzip. No sound
-  yet. [Corresponding source](packages/luanti-5.18.1-1-source.zip): the upstream
+  yet. [Corresponding source](packages/luanti-5.18.1-2-source.zip): the upstream
   archives, the okOS changes and build script, and licence notices.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.

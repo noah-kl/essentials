@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798009248
+Date: 1798067609
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -32,14 +32,14 @@ SHA256: cccc7ba53140b554b12e8a2dfd2df0c73a5eaa58df18ea5052971b436081e8d1
 File: packages/b3sum-1.8.7-2.okp
 
 Package: bash
-Version: 5.3.20-5
+Version: 5.3.20-6
 Summary: GNU Bourne-Again shell with readline history, completion and job control (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 1508520
-SHA256: df5f6f15f5eed7ac74101a4ce56db069a5bc342de1c52f71b531c50c35f80b57
-File: packages/bash-5.3.20-5.okp
+SHA256: c2db0b19ead60d6478ed98ed0d1e7b75fd8852a03f048ca2d3fcbfbad55aa1ba
+File: packages/bash-5.3.20-6.okp
 
 Package: bc
 Version: 7.0.3-2
@@ -122,14 +122,14 @@ SHA256: 030cc2b8f845bc647cf6d7ced2f043a898a657f0957560cd6acc9da35ae621f6
 File: packages/curl-8.23.0-2.okp
 
 Package: dash
-Version: 0.5.12-6
+Version: 0.5.12-7
 Summary: Debian Almquist shell: a small, fast POSIX shell (BSD licence)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network
 Size: 284016
-SHA256: 309a55738c48f4553aeae7791906ba701fdc6290bf314fbce4f19936e3a02247
-File: packages/dash-0.5.12-6.okp
+SHA256: f6024c2ac694d148804be9fcbc9b3d997e771dbd31cf78938c1705179721036a
+File: packages/dash-0.5.12-7.okp
 
 Package: dc
 Version: 7.0.3-2
@@ -262,14 +262,14 @@ SHA256: 234b365a85ce596025142530eee4f717f9b36e86f124b72e168193850d6586ac
 File: packages/jq-1.8.2-3.okp
 
 Package: less
-Version: 710-3
+Version: 710-4
 Summary: The less pager: page, search and scroll through text (GPL-3.0+ or Less License)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 589584
-SHA256: 5658728a784a3b2d2d695cc10d1f507a6c42d04a3069f64d7952ee5f680619e2
-File: packages/less-710-3.okp
+SHA256: e811dcc7c5861ac1f2176663d83efa9fe64939f73ee3fafe652dce923e90db51
+File: packages/less-710-4.okp
 
 Package: lua
 Version: 5.5.1-2
@@ -282,14 +282,14 @@ SHA256: 11fda0c76409344dba22aac6ac9158e67015d8a1af152830850d6248e8375fb6
 File: packages/lua-5.5.1-2.okp
 
 Package: luanti
-Version: 5.18.1-1
+Version: 5.18.1-2
 Summary: Luanti (formerly Minetest) voxel game engine with Minetest Game (LGPL-2.1+)
 Depends: 
 Architecture: x86_64
 Permissions: read,write,network,gui
-Size: 80203820
-SHA256: ab45368b38b51fa1875186312801eb99c9b48ba1237c95ef1270dac5d61e9251
-File: packages/luanti-5.18.1-1.okp
+Size: 80206732
+SHA256: 67079491c245f2f1e8581ef6029c9a18133d731e487fd8e3d7bca00717424dde
+File: packages/luanti-5.18.1-2.okp
 
 Package: lz4
 Version: 1.11.1-2
@@ -362,34 +362,34 @@ SHA256: b24532abeaced56620c5e7ff76847fbd52aefde4bee15ce381887ad68bca6626
 File: packages/mt7921e-firmware-20261124-1.okp
 
 Package: nano
-Version: 9.4-3
+Version: 9.4-4
 Summary: GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 970624
-SHA256: 030c9a97cb9a0410a3dfb0a69b08ecdb0140bc495fae9f64cb74d877e0187afd
-File: packages/nano-9.4-3.okp
+SHA256: d118cc3c2df5c5efcbed6b7006c66dca77ab1f6a786a9af9adb27de10460a602
+File: packages/nano-9.4-4.okp
 
 Package: okTerm
-Version: 0.2-3
+Version: 0.3-1
 Summary: Terminal emulator: xterm sequences, 24-bit colour, IBM Plex Mono, scrollback; runs bash (MIT/OFL parts)
 Depends: bash, dash, toybox, oktools
 Architecture: x86_64
-Permissions: read,write,clipboard,gui
-Size: 815604
-SHA256: 549a06e0f1babbd39bba615a7cba90e50a235e22045e6c08c3d1e187800e1107
-File: packages/okTerm-0.2-3.okp
+Permissions: read,write,network,clipboard,gui
+Size: 8640636
+SHA256: d62144bce07f90810ad5fa51b60c539d26ecf16c4c4bd062ede002eeb0f0d5fe
+File: packages/okTerm-0.3-1.okp
 
 Package: oktools
-Version: 0.2-2
+Version: 0.3-1
 Summary: okOS commands for the terminal: help, launch, open, ps, net, power, volume, version, lock, logout, reboot, shutdown
 Depends: 
 Architecture: x86_64
-Permissions: read,write
-Size: 111424
-SHA256: 2cd8988693ed1dff5075a4c0464ed5a2fea746a7e6219510b427be5e3ed06285
-File: packages/oktools-0.2-2.okp
+Permissions: read,write,network
+Size: 127808
+SHA256: 7b0ac5fc58d67e5170bb520194050038e2d7d40be700810e8d02bd3f58bca5b7
+File: packages/oktools-0.3-1.okp
 
 Package: python3
 Version: 3.13.18-2
@@ -432,14 +432,14 @@ SHA256: 8e859d90bab6a43c781f42ab04de8cafe542038dded50c99bad3396e83e78efb
 File: packages/sql-3.54.1-2.okp
 
 Package: toybox
-Version: 0.8.12-7
+Version: 0.8.12-8
 Summary: About 90 Unix command-line tools in one program, each runnable by name: ls, cat, grep, sed, sort, stty... (0BSD)
 Depends: 
 Architecture: x86_64
 Permissions: read,write
 Size: 611608
-SHA256: 62fd19d55cdb35da1c5f331e3f7d6f0afe6b0b7bd6dd027ae511b35e6b19f8c8
-File: packages/toybox-0.8.12-7.okp
+SHA256: c07cfe16d501d689cf02fe1211e209eb985b6b0ae6bd9b095525e306b84cc850
+File: packages/toybox-0.8.12-8.okp
 
 Package: tput
 Version: 6.6-2
