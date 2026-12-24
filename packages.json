@@ -266,6 +266,16 @@
     "summary": "MediaTek's firmware for the mt7921e driver (MediaTek binary licence)",
     "version": "20261124-1"
   },
+  "musescore": {
+    "arch": "x86_64",
+    "caps": 59,
+    "depends": [],
+    "sha256": "f0867bf289d4541a6dd7c80a6ab5c3d3f5989bccb7804dec8ebba6356f3475bc",
+    "size": 211195464,
+    "summary": "MuseScore Studio offline score editor and MusicXML tools (GPL-3.0-only)",
+    "url": "https://github.com/noah-kl/essentials/releases/download/musescore-4.7.8-1/musescore-4.7.8-1.okp",
+    "version": "4.7.8-1"
+  },
   "nano": {
     "arch": "x86_64",
     "depends": [],

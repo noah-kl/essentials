@@ -17,7 +17,7 @@ pkg install dash toybox
 - `packages/`: the `.okp` packages, plus anything a package's licence asks to
   publish beside it (DOOM's source).
 - `packages.json`: the maintainer's metadata, from which `index` is built.
-- Packages over GitHub's 100 MB file limit (LibreOffice) are attached to
+- Packages over GitHub's 100 MB file limit (LibreOffice and MuseScore Studio) are attached to
   [Releases](https://github.com/noah-kl/essentials/releases); the index
   gives their full URL.
 
@@ -96,6 +96,9 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
   is the upstream release plus the okOS patch and build files attached to
   its release.
+- MuseScore Studio 4.7.8-1 (GPL-3.0-only), linked statically with Qt 6.12.1.
+  The [corresponding source](https://github.com/noah-kl/essentials/releases/download/musescore-4.7.8-1/musescore-4.7.8-1-source.tar.gz)
+  includes the upstream archives and the okOS patches and build tools.
 - FeatherPad: GPL-3.0-or-later, linked statically with Qt 6.12.1 (used
   under the GPL-3.0) and hunspell 1.7.6 (MPL-1.1/GPL/LGPL), with the SCOWL
   en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-2-source.zip):

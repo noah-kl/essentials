@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798087483
+Date: 1798087578
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -360,6 +360,16 @@ Permissions: device
 Size: 3242832
 SHA256: b24532abeaced56620c5e7ff76847fbd52aefde4bee15ce381887ad68bca6626
 File: packages/mt7921e-firmware-20261124-1.okp
+
+Package: musescore
+Version: 4.7.8-1
+Summary: MuseScore Studio offline score editor and MusicXML tools (GPL-3.0-only)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,clipboard,gui,audio
+Size: 211195464
+SHA256: f0867bf289d4541a6dd7c80a6ab5c3d3f5989bccb7804dec8ebba6356f3475bc
+File: https://github.com/noah-kl/essentials/releases/download/musescore-4.7.8-1/musescore-4.7.8-1.okp
 
 Package: nano
 Version: 9.4-4
