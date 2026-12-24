@@ -2,19 +2,36 @@
   "FeatherPad": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/FeatherPad-1.6.4-2.okp",
+    "file": "packages/FeatherPad-1.6.4-3.okp",
     "summary": "Lightweight Qt text editor with tabs, highlighting and spell checking (GPL-3.0+)",
-    "version": "1.6.4-2"
+    "version": "1.6.4-3"
+  },
+  "KeePassXC": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/KeePassXC-2.8.0-1.okp",
+    "summary": "Password manager that fills in logins for the browser and other programs (GPL-2.0/GPL-3.0)",
+    "version": "2.8.0-1"
   },
   "LibreOffice": {
     "arch": "x86_64",
     "caps": 31,
     "depends": [],
-    "sha256": "3741197b9ec447318de60ffd54a4de2999f7212ad5f3642ff11ebfacfedd8d22",
-    "size": 282397632,
+    "sha256": "cb0494abda0bd6c3fbda425e4f74fcf5e81026f831ce769b313a8000d413a5c1",
+    "size": 285206352,
     "summary": "LibreOffice office suite: Writer, Calc, Impress, Draw (MPL-2.0; source: see the release)",
-    "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-1/LibreOffice-26.8.3.1-1.okp",
-    "version": "26.8.3.1-1"
+    "url": "https://github.com/noah-kl/essentials/releases/download/libreoffice-26.8.3.1-2/LibreOffice-26.8.3.1-2.okp",
+    "version": "26.8.3.1-2"
+  },
+  "WebCore": {
+    "arch": "x86_64",
+    "caps": 63,
+    "depends": [],
+    "sha256": "9c5d502f37f72543a62008d11c39b83e0d9849f25d6ecd9f66a8e36e1fabd476",
+    "size": 184749992,
+    "summary": "okOS's web browser, built on WPE WebKit (LGPL-2.1+ parts; source: see the release)",
+    "url": "https://github.com/noah-kl/essentials/releases/download/webcore-2.54.4-1/WebCore-2.54.4-1.okp",
+    "version": "2.54.4-1"
   },
   "b3sum": {
     "arch": "x86_64",
@@ -286,9 +303,9 @@
   "okDirStat": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/okDirStat-1.0-1.okp",
+    "file": "packages/okDirStat-1.0-2.okp",
     "summary": "Shows what uses the space on the drive: folder sizes, file types and a map of all files (MIT/OFL parts)",
-    "version": "1.0-1"
+    "version": "1.0-2"
   },
   "okTerm": {
     "arch": "x86_64",

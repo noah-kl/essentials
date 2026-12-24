@@ -17,7 +17,7 @@ pkg install dash toybox
 - `packages/`: the `.okp` packages, plus anything a package's licence asks to
   publish beside it (DOOM's source).
 - `packages.json`: the maintainer's metadata, from which `index` is built.
-- Packages over GitHub's 100 MB file limit (LibreOffice and MuseScore Studio) are attached to
+- Packages over GitHub's 100 MB file limit (LibreOffice, MuseScore Studio and WebCore) are attached to
   [Releases](https://github.com/noah-kl/essentials/releases); the index
   gives their full URL.
 
@@ -95,13 +95,24 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - The Lua and SQLite okOS adapters use the [okOS MIT licence](packages/okos-port-LICENSE.txt).
 - LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
   is the upstream release plus the okOS patch and build files attached to
-  its release.
+  [its release](https://github.com/noah-kl/essentials/releases/tag/libreoffice-26.8.3.1-2).
+- WebCore, okOS's web browser, links WPE WebKit 2.54.4, GLib, glib-networking,
+  libsoup, libtasn1, libgcrypt, libgpg-error, FFmpeg (all LGPL) and Hunspell
+  (MPL-1.1/GPL/LGPL) statically, with other libraries under permissive licences.
+  The licence texts are in a pack inside the package.
+  [Source](https://github.com/noah-kl/essentials/releases/download/webcore-2.54.4-1/okos-webcore-2.54.4-1-source.tar.xz):
+  the upstream archives of those libraries, the okOS changes and build scripts,
+  and the object files and script to link the browser with a changed library.
+- KeePassXC 2.8.0 (GPL-2.0 or GPL-3.0), linked statically with Qt 6.12.1 (used
+  under the GPL-3.0), Botan (BSD-2-Clause), qrencode (LGPL-2.1), zlib and
+  minizip (zlib licence). [Corresponding source](packages/KeePassXC-2.8.0-1-source.zip):
+  the upstream archives, the okOS patch and build files, and licence notices.
 - MuseScore Studio 4.7.8-1 (GPL-3.0-only), linked statically with Qt 6.12.1.
   The [corresponding source](https://github.com/noah-kl/essentials/releases/download/musescore-4.7.8-1/musescore-4.7.8-1-source.tar.gz)
   includes the upstream archives and the okOS patches and build tools.
 - FeatherPad: GPL-3.0-or-later, linked statically with Qt 6.12.1 (used
   under the GPL-3.0) and hunspell 1.7.6 (MPL-1.1/GPL/LGPL), with the SCOWL
-  en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-2-source.zip):
+  en_US dictionary. [Corresponding source](packages/FeatherPad-1.6.4-3-source.zip) (earlier: [1.6.4-2](packages/FeatherPad-1.6.4-2-source.zip)):
   the upstream archives, the okOS patch and build files, and licence notices.
 - bash 5.3 with official patches 1–20 (GPL-3.0-or-later), linked statically
   with ncurses 6.6 (MIT/X11). [Corresponding source](packages/bash-5.3.20-6-source.tar.gz) (earlier: [5.3.20-3](packages/bash-5.3.20-3-source.tar.gz), [5.3.20-2](packages/bash-5.3.20-2-source.tar.gz), [5.3.20-1](packages/bash-5.3.20-1-source.tar.gz)):
