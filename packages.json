@@ -273,6 +273,13 @@
     "summary": "GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)",
     "version": "9.4-4"
   },
+  "okDirStat": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/okDirStat-1.0-1.okp",
+    "summary": "Shows what uses the space on the drive: folder sizes, file types and a map of all files (MIT/OFL parts)",
+    "version": "1.0-1"
+  },
   "okTerm": {
     "arch": "x86_64",
     "depends": [

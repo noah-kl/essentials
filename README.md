@@ -113,6 +113,8 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   MIT), IBM Plex Mono and Noto Emoji (SIL OFL 1.1), DejaVu Sans Mono (Bitstream
   Vera and Arev licences) and Droid Sans Fallback (Apache-2.0). The licence texts are in a pack
   inside the package.
+- okDirStat (okOS, MIT) includes stb_truetype (public domain or MIT) and Inter
+  (SIL OFL 1.1). The licence texts are in a pack inside the package.
 - bash, less, nano, tput and okTerm carry their licence texts in a pack
   inside the package as well.
 - e1000, e1000e, igb and r8169: network drivers from Linux 6.18.70 with okOS's

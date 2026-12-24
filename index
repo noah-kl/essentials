@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798067609
+Date: 1798087483
 
 Package: FeatherPad
 Version: 1.6.4-2
@@ -370,6 +370,16 @@ Permissions: read,write
 Size: 970624
 SHA256: d118cc3c2df5c5efcbed6b7006c66dca77ab1f6a786a9af9adb27de10460a602
 File: packages/nano-9.4-4.okp
+
+Package: okDirStat
+Version: 1.0-1
+Summary: Shows what uses the space on the drive: folder sizes, file types and a map of all files (MIT/OFL parts)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,clipboard,gui
+Size: 1131032
+SHA256: 89cb47d75fa4bcbcf7eda994fd57c76cd837156e3ecbb3b5858c815b2098a35a
+File: packages/okDirStat-1.0-1.okp
 
 Package: okTerm
 Version: 0.3-1
