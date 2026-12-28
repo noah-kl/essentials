@@ -300,6 +300,13 @@
     "summary": "GNU nano text editor for the terminal, with UTF-8 (GPL-3.0-or-later)",
     "version": "9.4-4"
   },
+  "nicotine": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/nicotine-3.3.11-1.okp",
+    "summary": "Nicotine+: shares music and other files on the Soulseek network (GPL-3.0+)",
+    "version": "3.3.11-1"
+  },
   "okDirStat": {
     "arch": "x86_64",
     "depends": [],

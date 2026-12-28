@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798145433
+Date: 1798493243
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -400,6 +400,16 @@ Permissions: read,write
 Size: 970624
 SHA256: d118cc3c2df5c5efcbed6b7006c66dca77ab1f6a786a9af9adb27de10460a602
 File: packages/nano-9.4-4.okp
+
+Package: nicotine
+Version: 3.3.11-1
+Summary: Nicotine+: shares music and other files on the Soulseek network (GPL-3.0+)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network,clipboard,gui
+Size: 48281732
+SHA256: 036b3e961576d7358a8142eae89a175019ba96b6134c3d162282a8806a5878ef
+File: packages/nicotine-3.3.11-1.okp
 
 Package: okDirStat
 Version: 1.0-2

@@ -107,6 +107,12 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   under the GPL-3.0), Botan (BSD-2-Clause), qrencode (LGPL-2.1), zlib and
   minizip (zlib licence). [Corresponding source](packages/KeePassXC-2.8.0-1-source.zip):
   the upstream archives, the okOS patch and build files, and licence notices.
+- Nicotine+ 3.3.11 (GPL-3.0-or-later) with a window made for okOS, linked
+  statically with CPython 3.13 (Python licence) and Qt 6.12.1 (used under the
+  GPL-3.0). It includes DejaVu Sans (Bitstream Vera licence), Droid Sans
+  Fallback (Apache-2.0) and Noto Emoji (SIL OFL 1.1).
+  [Corresponding source](packages/nicotine-3.3.11-1-source.zip):
+  the upstream archive, the okOS patch and build files, and licence notices.
 - MuseScore Studio 4.7.8-1 (GPL-3.0-only), linked statically with Qt 6.12.1.
   The [corresponding source](https://github.com/noah-kl/essentials/releases/download/musescore-4.7.8-1/musescore-4.7.8-1-source.tar.gz)
   includes the upstream archives and the okOS patches and build tools.
