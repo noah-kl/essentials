@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798493243
+Date: 1798610683
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -520,6 +520,16 @@ Permissions: read,write
 Size: 316744
 SHA256: 4aa0e2b77f3447c92baceaab4d48d8847170064b619c97e7c24ce1fa7fac3d85
 File: packages/unzip-6.0-2.okp
+
+Package: vlc
+Version: 3.0.24-1
+Summary: Plays video and music files
+Depends: 
+Architecture: x86_64
+Permissions: read,write,network,gui,audio
+Size: 38132028
+SHA256: 308c9d6dbe5b739493157dbe2ffdec254536f3ad3bbfeb3f34cb89a63c29e962
+File: https://github.com/noah-kl/essentials/releases/download/vlc-3.0.24-1/vlc-3.0.24-1.okp
 
 Package: xz
 Version: 5.8.5-2

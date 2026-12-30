@@ -389,6 +389,16 @@
     "summary": "Extract and inspect ZIP archives (Info-ZIP, with Debian maintenance patches)",
     "version": "6.0-2"
   },
+  "vlc": {
+    "arch": "x86_64",
+    "caps": 55,
+    "depends": [],
+    "sha256": "308c9d6dbe5b739493157dbe2ffdec254536f3ad3bbfeb3f34cb89a63c29e962",
+    "size": 38132028,
+    "summary": "Plays video and music files",
+    "url": "https://github.com/noah-kl/essentials/releases/download/vlc-3.0.24-1/vlc-3.0.24-1.okp",
+    "version": "3.0.24-1"
+  },
   "xz": {
     "arch": "x86_64",
     "depends": [],

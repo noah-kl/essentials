@@ -96,6 +96,10 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - LibreOffice: MPL-2.0 (some parts also LGPLv3+). The corresponding source
   is the upstream release plus the okOS patch and build files attached to
   [its release](https://github.com/noah-kl/essentials/releases/tag/libreoffice-26.8.3.1-2).
+- VLC 3.0.24 (GPL-3.0-or-later), linked statically with Qt 6.12.1,
+  FFmpeg (LGPL-2.1-or-later), and the libraries listed in the package.
+  The [corresponding source](https://github.com/noah-kl/essentials/releases/download/vlc-3.0.24-1/vlc-3.0.24-1-source.zip)
+  includes upstream sources, okOS patches, build scripts, and licence notices.
 - WebCore, okOS's web browser, links WPE WebKit 2.54.4, GLib, glib-networking,
   libsoup, libtasn1, libgcrypt, libgpg-error, FFmpeg (all LGPL) and Hunspell
   (MPL-1.1/GPL/LGPL) statically, with other libraries under permissive licences.
