@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798610683
+Date: 1798678968
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -280,6 +280,16 @@ Permissions: read,write
 Size: 1060792
 SHA256: 234b365a85ce596025142530eee4f717f9b36e86f124b72e168193850d6586ac
 File: packages/jq-1.8.2-3.okp
+
+Package: krita
+Version: 6.0.4.1-1
+Summary: Krita digital painting with a software canvas (experimental Qt 6 port)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,clipboard,gui
+Size: 167003288
+SHA256: 007c6714b32e41a28f6dd557178c5a934169090497f6442d1d83fc72a6392a7b
+File: https://github.com/noah-kl/essentials/releases/download/krita-6.0.4.1-1/krita-6.0.4.1-1.okp
 
 Package: less
 Version: 710-4

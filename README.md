@@ -160,5 +160,8 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   LLVM, SQLite, zlib, zstd, libpng, libjpeg-turbo, FreeType and libzip. No sound
   yet. [Corresponding source](packages/luanti-5.18.1-2-source.zip): the upstream
   archives, the okOS changes and build script, and licence notices.
+- Krita 6.0.4.1 is an experimental x86-64 port with a software canvas,
+  basic painting tools, and KRA and PNG support. Licence notices are in
+  the package. [Corresponding source](https://github.com/noah-kl/essentials/releases/download/krita-6.0.4.1-1/krita-6.0.4.1-1-source.zip).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.

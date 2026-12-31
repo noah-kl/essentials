@@ -209,6 +209,16 @@
     "summary": "Command-line JSON processor with regex support (MIT; bundled ICU and BSD-2-Clause code)",
     "version": "1.8.2-3"
   },
+  "krita": {
+    "arch": "x86_64",
+    "caps": 27,
+    "depends": [],
+    "sha256": "007c6714b32e41a28f6dd557178c5a934169090497f6442d1d83fc72a6392a7b",
+    "size": 167003288,
+    "summary": "Krita digital painting with a software canvas (experimental Qt 6 port)",
+    "url": "https://github.com/noah-kl/essentials/releases/download/krita-6.0.4.1-1/krita-6.0.4.1-1.okp",
+    "version": "6.0.4.1-1"
+  },
   "less": {
     "arch": "x86_64",
     "depends": [],
