@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798695470
+Date: 1798755950
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -460,6 +460,16 @@ Permissions: read,write,network
 Size: 127808
 SHA256: 7b0ac5fc58d67e5170bb520194050038e2d7d40be700810e8d02bd3f58bca5b7
 File: packages/oktools-0.3-1.okp
+
+Package: powered-chess
+Version: 1.0-1
+Summary: Powered Chess variant with local play, three bot levels, analysis, and FEN/PGN saves
+Depends: 
+Architecture: x86_64
+Permissions: read,write,gui
+Size: 108384
+SHA256: c29d7648b9b5986c2594d14c13a624293dc724ca30274fd72d7fd44a55a435c6
+File: packages/powered-chess-1.0-1.okp
 
 Package: python3
 Version: 3.13.18-2

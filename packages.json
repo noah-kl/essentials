@@ -350,6 +350,13 @@
     "summary": "okOS commands for the terminal: help, launch, open, ps, net, power, volume, version, lock, logout, reboot, shutdown",
     "version": "0.3-1"
   },
+  "powered-chess": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/powered-chess-1.0-1.okp",
+    "summary": "Powered Chess variant with local play, three bot levels, analysis, and FEN/PGN saves",
+    "version": "1.0-1"
+  },
   "python3": {
     "arch": "x86_64",
     "depends": [],
