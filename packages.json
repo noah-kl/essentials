@@ -317,6 +317,13 @@
     "summary": "Nicotine+: shares music and other files on the Soulseek network (GPL-3.0+)",
     "version": "3.3.11-1"
   },
+  "ocr": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/ocr-5.5.6-1.okp",
+    "summary": "Scan Text extracts English text from PNG, JPEG and TIFF images offline",
+    "version": "5.5.6-1"
+  },
   "okDirStat": {
     "arch": "x86_64",
     "depends": [],

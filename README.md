@@ -163,5 +163,9 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
 - Krita 6.0.4.1 is an experimental x86-64 port with a software canvas,
   basic painting tools, and KRA and PNG support. Licence notices are in
   the package. [Corresponding source](https://github.com/noah-kl/essentials/releases/download/krita-6.0.4.1-1/krita-6.0.4.1-1-source.zip).
+- Scan Text (`ocr`) uses Tesseract 5.5.6 and tessdata_fast 4.1.0 to
+  recognize English text in PNG, JPEG and TIFF images offline. It can copy
+  the result or save it as a UTF-8 text file. Licence notices are in the
+  package. [Build sources](https://github.com/noah-kl/essentials/releases/download/ocr-5.5.6-1/ocr-5.5.6-1-source.zip).
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
   `packages/doom-0.1-2-source.zip`. Game data (a WAD) is not included.
