@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798755950
+Date: 1798763279
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -422,14 +422,14 @@ SHA256: 036b3e961576d7358a8142eae89a175019ba96b6134c3d162282a8806a5878ef
 File: packages/nicotine-3.3.11-1.okp
 
 Package: ocr
-Version: 5.5.6-1
+Version: 5.5.6-2
 Summary: Scan Text extracts English text from PNG, JPEG and TIFF images offline
 Depends: 
 Architecture: x86_64
 Permissions: read,write,clipboard,gui
-Size: 8342912
-SHA256: 47b76bcbef6711ecdfeb08c0de572bdcd880d76b2dc8755683c8197d79ed3546
-File: packages/ocr-5.5.6-1.okp
+Size: 8362684
+SHA256: 52fcecc8c975de64ea38dafbcfc98655472a105eb7b06c75cd7fe79dfd581983
+File: packages/ocr-5.5.6-2.okp
 
 Package: okDirStat
 Version: 1.0-2

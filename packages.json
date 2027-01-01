@@ -320,9 +320,9 @@
   "ocr": {
     "arch": "x86_64",
     "depends": [],
-    "file": "packages/ocr-5.5.6-1.okp",
+    "file": "packages/ocr-5.5.6-2.okp",
     "summary": "Scan Text extracts English text from PNG, JPEG and TIFF images offline",
-    "version": "5.5.6-1"
+    "version": "5.5.6-2"
   },
   "okDirStat": {
     "arch": "x86_64",
