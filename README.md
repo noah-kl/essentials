@@ -167,6 +167,11 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   recognize English text in PNG, JPEG and TIFF images offline. It can copy
   the result or save it as a UTF-8 text file. Licence notices are in the
   package. [Build sources](https://github.com/noah-kl/essentials/releases/download/ocr-5.5.6-2/ocr-5.5.6-2-source.zip).
+- Audacity 4.0.2 (GPL-3.0) edits, plays and exports audio files. It can't record
+  yet. Linked statically with Qt 6.12.1, wxWidgets, the codecs FLAC,
+  LAME, mpg123, Ogg, Opus, Vorbis, WavPack and TwoLAME, libsndfile, libid3tag, SoX
+  Resampler, PortAudio, SQLite, FreeType and HarfBuzz. Licence notices are in the
+  package. [Corresponding source](https://github.com/noah-kl/essentials/releases/download/audacity-4.0.2-1/audacity-4.0.2-1-source.zip).
 - Powered Chess includes the Cburnett piece set by Colin M. L. Burnett
   under the 3-clause BSD licence. The package includes the SVGs and licence.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is

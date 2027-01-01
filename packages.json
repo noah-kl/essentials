@@ -33,6 +33,16 @@
     "url": "https://github.com/noah-kl/essentials/releases/download/webcore-2.54.4-1/WebCore-2.54.4-1.okp",
     "version": "2.54.4-1"
   },
+  "audacity": {
+    "arch": "x86_64",
+    "caps": 59,
+    "depends": [],
+    "sha256": "3c30b7bf44d5f5f1c6ccdd6c4eb43ad8975fdfb179b74cd88f278c5bd8cd98a5",
+    "size": 71700500,
+    "summary": "Edit and export audio files (no recording yet)",
+    "url": "https://github.com/noah-kl/essentials/releases/download/audacity-4.0.2-1/audacity-4.0.2-1.okp",
+    "version": "4.0.2-1"
+  },
   "b3sum": {
     "arch": "x86_64",
     "depends": [],

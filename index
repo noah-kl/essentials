@@ -1,5 +1,5 @@
 Repository: essentials
-Date: 1798763279
+Date: 1798765653
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -40,6 +40,16 @@ Permissions: read,write,network,clipboard,gui,audio
 Size: 184749992
 SHA256: 9c5d502f37f72543a62008d11c39b83e0d9849f25d6ecd9f66a8e36e1fabd476
 File: https://github.com/noah-kl/essentials/releases/download/webcore-2.54.4-1/WebCore-2.54.4-1.okp
+
+Package: audacity
+Version: 4.0.2-1
+Summary: Edit and export audio files (no recording yet)
+Depends: 
+Architecture: x86_64
+Permissions: read,write,clipboard,gui,audio
+Size: 71700500
+SHA256: 3c30b7bf44d5f5f1c6ccdd6c4eb43ad8975fdfb179b74cd88f278c5bd8cd98a5
+File: https://github.com/noah-kl/essentials/releases/download/audacity-4.0.2-1/audacity-4.0.2-1.okp
 
 Package: b3sum
 Version: 1.8.7-2
