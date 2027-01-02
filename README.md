@@ -13,7 +13,10 @@ pkg install dash toybox
 
 - `index`: the package list, one stanza per package (name, version,
   summary, dependencies, architecture, permissions, size, SHA-256, file).
-- `index.sig`: an ECDSA P-256 signature of `index` (SHA-256, DER).
+- `index.f48a0d83ca3f4c77.sig`: an ECDSA P-256 signature of `index` (SHA-256,
+  DER) with the key below, whose SHA-256 begins with the digits in the name.
+- `index.sig`: the same with the key used until 2 January 2027, for okOS 0.9.52
+  and older. It will go away.
 - `packages/`: the `.okp` packages, plus anything a package's licence asks to
   publish beside it (DOOM's source).
 - `packages.json`: the maintainer's metadata, from which `index` is built.
@@ -26,10 +29,11 @@ verify, an index older than the one it already has, and any package whose
 size or SHA-256 differs from the signed index. So these files can be
 mirrored anywhere without being trusted.
 
-Public key (for `pkg repo add`):
+The public key since 2 January 2027, for okOS 0.9.53 and newer, which move to
+it by themselves:
 
 ```
-04dfef1c662e02c8e0faa8308b1cf11668ad7e18d1f35780196e964a3909e2cb761f44c526cf87da799a7ccc485297ceec69210fc29b4cfd2ddf92f0ca82b69e0c
+047caeda0d823c5e7fc9e690fc2f35738bb1b94904ba34ed6f6e5eda2d3b8fcc8c41ece74165682303415c5f51e394f025f329c967cefa14df8ff1f149852aad61
 ```
 
 ## Maintaining
