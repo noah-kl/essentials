@@ -1,5 +1,25 @@
 Repository: essentials
-Date: 1798765653
+Date: 1798863897
+
+Package: 7z
+Version: 26.07-1
+Summary: 7-Zip under its shorter command name, the same program as 7zz
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 2899928
+SHA256: 2f9087219cf29198a995b3fcd7018f234061f4bfb0a2521a6f8dac7e33e0820b
+File: packages/7z-26.07-1.okp
+
+Package: 7zz
+Version: 26.07-1
+Summary: 7-Zip: packs and unpacks 7z, ZIP, TAR, XZ and more, and unpacks RAR, in the terminal
+Depends: 
+Architecture: x86_64
+Permissions: read,write
+Size: 2899928
+SHA256: a223d7e85969abe31fe815ff06d1806602df13a9ccf4d0b9a476471147ce330f
+File: packages/7zz-26.07-1.okp
 
 Package: FeatherPad
 Version: 1.6.4-3
@@ -450,6 +470,16 @@ Permissions: read,write,clipboard,gui
 Size: 1131032
 SHA256: 4b099ceb25177b861addb986dc8379bb0666a314fe6d0915831a0e00a732b308
 File: packages/okDirStat-1.0-2.okp
+
+Package: okMusic
+Version: 1.0-1
+Summary: Make music: eight tracks, built-in instruments, piano roll, mixer and recording
+Depends: 
+Architecture: x86_64
+Permissions: read,write,gui,audio,microphone
+Size: 256772
+SHA256: 0a42dd8cf3e340602dc95d8f2238c01e526bc1d646ddb6b2b1b3c6de5ce66be3
+File: packages/okMusic-1.0-1.okp
 
 Package: okTerm
 Version: 0.3-1

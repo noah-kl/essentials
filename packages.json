@@ -1,4 +1,18 @@
 {
+  "7z": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/7z-26.07-1.okp",
+    "summary": "7-Zip under its shorter command name, the same program as 7zz",
+    "version": "26.07-1"
+  },
+  "7zz": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/7zz-26.07-1.okp",
+    "summary": "7-Zip: packs and unpacks 7z, ZIP, TAR, XZ and more, and unpacks RAR, in the terminal",
+    "version": "26.07-1"
+  },
   "FeatherPad": {
     "arch": "x86_64",
     "depends": [],
@@ -340,6 +354,13 @@
     "file": "packages/okDirStat-1.0-2.okp",
     "summary": "Shows what uses the space on the drive: folder sizes, file types and a map of all files (MIT/OFL parts)",
     "version": "1.0-2"
+  },
+  "okMusic": {
+    "arch": "x86_64",
+    "depends": [],
+    "file": "packages/okMusic-1.0-1.okp",
+    "summary": "Make music: eight tracks, built-in instruments, piano roll, mixer and recording",
+    "version": "1.0-1"
   },
   "okTerm": {
     "arch": "x86_64",

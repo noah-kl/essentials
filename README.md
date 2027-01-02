@@ -172,6 +172,13 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   LAME, mpg123, Ogg, Opus, Vorbis, WavPack and TwoLAME, libsndfile, libid3tag, SoX
   Resampler, PortAudio, SQLite, FreeType and HarfBuzz. Licence notices are in the
   package. [Corresponding source](https://github.com/noah-kl/essentials/releases/download/audacity-4.0.2-1/audacity-4.0.2-1-source.zip).
+- 7-Zip 26.07 (`7zz`, and the same program as `7z`): LGPL-2.1-or-later, with
+  BSD and public domain parts. The RAR code is under the unRAR restriction: it
+  may not be used to recreate the RAR compression algorithm. The licence texts
+  are in the packages. [Corresponding source](packages/7zip-26.07-1-source.tar.gz):
+  the upstream archive, the okOS patch and the build recipe.
+- okMusic (okOS, MIT) makes music on eight tracks with built-in instruments,
+  records from the microphone, and exports WAV and MIDI files.
 - Powered Chess includes the Cburnett piece set by Colin M. L. Burnett
   under the 3-clause BSD licence. The package includes the SVGs and licence.
 - doom (doomgeneric): GPL-2.0-or-later. The corresponding source is
