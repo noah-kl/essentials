@@ -177,6 +177,20 @@ python3 tools/pkgrepo.py ../essentials add build/x86_64/shell-ports/dash.okp \
   may not be used to recreate the RAR compression algorithm. The licence texts
   are in the packages. [Corresponding source](packages/7zip-26.07-1-source.tar.gz):
   the upstream archive, the okOS patch and the build recipe.
+- QEMU 11.2.0 (`qemu-system-x86_64` and `qemu-img`, GPL-2.0 with parts under
+  other licences) runs BIOS guests in a window with software emulation. Guests
+  have no network. Linked statically with GLib (LGPL-2.1-or-later), PCRE2,
+  libffi, pixman, zlib and SDL2, with SeaBIOS (LGPL-3.0) as firmware. The licence
+  texts are in the packages.
+  [Corresponding source](https://github.com/noah-kl/essentials/releases/download/qemu-11.2.0-1/qemu-11.2.0-1-source.zip).
+  Try it in Terminal, with the CD image in your home folder:
+
+  ```
+  launch qemu-img create -f qcow2 guest.qcow2 64M
+  launch qemu-system-x86_64 -m 384 -nic none -display sdl -cdrom guest.iso -boot d -hda guest.qcow2
+  ```
+
+  Ctrl+Alt+G releases the mouse.
 - okMusic (okOS, MIT) makes music on eight tracks with built-in instruments,
   records from the microphone, and exports WAV and MIDI files.
 - Powered Chess includes the Cburnett piece set by Colin M. L. Burnett
